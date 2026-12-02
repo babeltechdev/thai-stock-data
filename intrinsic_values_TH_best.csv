@@ -1,7 +1,7 @@
 symbol,sector,last_price,intrinsic_value,margin_%,pt_mean,pt_median,pt_high,pt_low,pt_count,rec_mean,last_update,source
 2S,Basic Materials,3.140000104904175,10.262517978936469,226.83177184956355,,,,,,,,yfinance.info/recommendations
 88TH,Consumer Defensive,3.220000028610229,4.87528734483105,51.406437935196315,,,,,,,,yfinance.info/recommendations
-A,Real Estate,2.34,,,,,,,,,,yfinance.info/recommendations
+A,Real Estate,2.3399999141693115,,,,,,,,,,yfinance.info/recommendations
 A5,Real Estate,1.7699999809265137,0.2194965983881442,-87.59906210432568,,,,,,,,yfinance.info/recommendations
 AAI,Consumer Defensive,4.179999828338623,2.808325922954769,-32.815166548201454,4.9,4.9,5.0,4.8,2.0,1.0,1970-01-01,yfinance.info/recommendations
 AAV,Industrials,0.6700000166893005,-0.2056994541262336,-130.70141029886312,0.926,0.9,1.36,0.69,10.0,2.8,1970-01-01,yfinance.info/recommendations
@@ -17,15 +17,15 @@ AE,Consumer Cyclical,0.1099999994039535,-0.2635011109951792,-339.5464658390796,,
 AEONTS,Financial Services,89.5,,,103.7,103.0,135.0,70.0,10.0,2.7,1970-01-01,yfinance.info/recommendations
 AF,Financial Services,0.4000000059604645,-1.264271234942096,-416.0678040257467,,,,,,,,yfinance.info/recommendations
 AFC,Consumer Cyclical,3.859999895095825,15.326571725254832,297.06145445048895,,,,,,,,yfinance.info/recommendations
-AGE,Energy,1.2699999809265137,1.2964930728252893,2.0860702595796776,,,,,,,,yfinance.info/recommendations
+AGE,Energy,1.2699999809265137,1.7096046511514502,34.614541482451685,,,,,,,,yfinance.info/recommendations
 AH,Consumer Cyclical,15.199999809265137,31.795005670968983,109.1776715127877,18.06667,18.0,19.2,17.0,3.0,,1970-01-01,yfinance.info/recommendations
 AHC,Healthcare,11.75,13.465711508654817,14.601800073658014,,,,,,,,yfinance.info/recommendations
 AI,Industrials,3.2799999713897705,4.947647328076912,50.842907659555316,,,,,,,,yfinance.info/recommendations
 AIE,Consumer Defensive,1.340000033378601,2.662874592475816,98.72197956307456,,,,,,,,yfinance.info/recommendations
 AIMCG,Real Estate,1.340000033378601,,,,,,,,,,yfinance.info/recommendations
 AIMIRT,Real Estate,11.850000381469728,,,13.2,13.2,13.2,13.2,1.0,,1970-01-01,yfinance.info/recommendations
-AIRA,Financial Services,0.81,-0.2249483446919452,-127.77140057925249,,,,,,,,yfinance.info/recommendations
-AIT,Technology,4.699999809265137,3.289822515141683,-30.00377343300234,,,,,,,,yfinance.info/recommendations
+AIRA,Financial Services,0.8100000023841858,-0.2249483446919452,-127.77140049750906,,,,,,,,yfinance.info/recommendations
+AIT,Technology,4.699999809265137,3.8004221014084743,-19.139952007728166,,,,,,,,yfinance.info/recommendations
 AJ,Consumer Cyclical,1.950000047683716,-9.837474272278984,-604.4858477805838,,,,,,,,yfinance.info/recommendations
 AJA,Technology,0.1099999994039535,,,,,,,,,,yfinance.info/recommendations
 AKP,Industrials,0.7300000190734863,2.721163764842152,272.762149827865,,,,,,,,yfinance.info/recommendations
@@ -33,12 +33,12 @@ AKR,Industrials,0.9399999976158142,1.4907581048008296,58.59128814701495,,,,,,,,y
 ALLA,Industrials,1.059999942779541,1.540232682634712,45.3049779036686,,,,,,,,yfinance.info/recommendations
 ALLY,Real Estate,4.619999885559082,,,5.3,5.3,5.3,5.3,1.0,,1970-01-01,yfinance.info/recommendations
 ALPHAX,Utilities,0.1500000059604644,-0.0469651317298967,-131.3100865757801,,,,,,,,yfinance.info/recommendations
-ALT,Technology,1.3200000524520874,0.6800193922031393,-48.48338142563655,,,,,,,,yfinance.info/recommendations
+ALT,Technology,1.3200000524520874,0.3542330800069096,-73.16416167189756,,,,,,,,yfinance.info/recommendations
 ALUCON,Basic Materials,258.0,215.936166997802,-16.30381124116202,,,,,,,,yfinance.info/recommendations
 AMA,Industrials,3.559999942779541,9.412444840919225,164.39452225300516,,,,,,,,yfinance.info/recommendations
 AMANAH,Financial Services,0.6200000047683716,-1.491109365735193,-340.50150875277217,0.72,0.72,0.72,0.72,1.0,,1970-01-01,yfinance.info/recommendations
-AMARC,Technology,2.799999952316284,15.50707061170036,453.8239598494358,3.8,3.8,3.8,3.8,1.0,,1970-01-01,yfinance.info/recommendations
-AMARIN,Communication Services,1.64,3.1712673935289506,93.36996302005798,,,,,,,,yfinance.info/recommendations
+AMARC,Technology,2.799999952316284,6.314462095961357,125.51650726771454,3.8,3.8,3.8,3.8,1.0,,1970-01-01,yfinance.info/recommendations
+AMARIN,Communication Services,1.6399999856948853,3.1712673935289506,93.36996470675281,,,,,,,,yfinance.info/recommendations
 AMATA,Real Estate,25.899999618530277,15.388024120550046,-40.586778582264486,34.17,35.0,40.5,22.7,15.0,1.5625,1970-01-01,yfinance.info/recommendations
 AMATAR,Real Estate,7.28000020980835,,,,,,,,,,yfinance.info/recommendations
 AMATAV,Real Estate,2.039999961853028,4.999233907006262,145.06049022006957,,,,,,,,yfinance.info/recommendations
@@ -46,12 +46,12 @@ AMC,Basic Materials,2.039999961853028,5.082774701056473,149.15562725989219,,,,,,
 AMR,Industrials,0.3600000143051147,-2.124130108193126,-690.0361177188286,,,,,,,,yfinance.info/recommendations
 ANAN,Real Estate,0.3000000119209289,1.8036314196211496,501.21044931709315,,,,,,,,yfinance.info/recommendations
 ANI,Industrials,3.200000047683716,5.75169061104847,79.74032891692507,,,,,,,,yfinance.info/recommendations
-AOT,Industrials,56.5,22.41247995669435,-60.33189388195689,68.16304,70.0,85.0,46.0,23.0,1.65217,1970-01-01,yfinance.info/recommendations
+AOT,Industrials,56.5,22.41247995669435,-60.33189388195689,67.94565,69.0,85.0,46.0,23.0,1.65217,1970-01-01,yfinance.info/recommendations
 AP,Real Estate,8.100000381469727,6.964744493373797,-14.015504131247209,10.16538,10.0,11.4,9.25,13.0,1.15385,1970-01-01,yfinance.info/recommendations
 APCO,Consumer Defensive,3.0,1.690567682049299,-43.64774393169004,,,,,,,,yfinance.info/recommendations
 APCS,Industrials,1.100000023841858,-0.7751588041475288,-170.46898066785587,,,,,,,,yfinance.info/recommendations
 APO,Consumer Defensive,1.399999976158142,-0.2079998897737909,-114.85713523685772,,,,,,,,yfinance.info/recommendations
-APP,Technology,3.539999961853028,1.7003187840331662,-51.968395413678834,,,,,,,,yfinance.info/recommendations
+APP,Technology,3.539999961853028,1.5586255520304024,-55.9710291292056,,,,,,,,yfinance.info/recommendations
 APURE,Consumer Defensive,1.9700000286102293,0.4053295448337091,-79.42489650014595,,,,,,,,yfinance.info/recommendations
 AQUA,Consumer Cyclical,0.1000000014901161,-0.4159245149281482,-515.9245087303901,,,,,,,,yfinance.info/recommendations
 ARIN,Real Estate,0.3600000143051147,-0.8053770697349869,-323.7158438144942,,,,,,,,yfinance.info/recommendations
@@ -63,24 +63,24 @@ ASEFA,Industrials,6.300000190734863,6.472791304544697,2.742716009182826,,,,,,,,y
 ASIA,Consumer Cyclical,5.679999828338623,4.061011943258639,-28.503308697344306,,,,,,,,yfinance.info/recommendations
 ASIAN,Consumer Defensive,6.980000019073486,9.122618709167718,30.696542754145135,,,,,,,,yfinance.info/recommendations
 ASIMAR,Industrials,1.3600000143051147,-126.41157583807951,-9394.968713854674,,,,,,,,yfinance.info/recommendations
-ASK,Financial Services,9.18000030517578,1.930647469809704,-78.96898250949747,13.25,13.0,14.0,12.75,3.0,,1970-01-01,yfinance.info/recommendations
+ASK,Financial Services,9.18000030517578,1.930647469809704,-78.96898250949747,13.25,13.0,14.0,12.75,3.0,,,yfinance.info/recommendations
 ASN,Financial Services,0.8399999737739563,1.2621147516324354,50.25176083780093,,,,,,,,yfinance.info/recommendations
 ASP,Financial Services,2.299999952316284,4.175134369962289,81.52758506614725,,,,,,,,yfinance.info/recommendations
 ASTR,Financial Services,3.7200000286102295,-0.7150816036810372,-119.22262360702689,,,,,,,,yfinance.info/recommendations
 ASW,Real Estate,7.5,-1.0751666659110095,-114.33555554548012,10.075,9.95,11.0,9.4,4.0,,1970-01-01,yfinance.info/recommendations
-ATLAS,Energy,1.649999976158142,3.863320639688565,134.14064821285126,,,,,,,,yfinance.info/recommendations
+ATLAS,Energy,1.649999976158142,1.0544160464636223,-36.095996260634905,,,,,,,,yfinance.info/recommendations
 ATP30,Industrials,0.699999988079071,1.7839277277909655,154.84682259586776,1.08,1.08,1.08,1.08,1.0,,1970-01-01,yfinance.info/recommendations
 AU,Consumer Cyclical,3.7799999713897705,4.449166528878508,17.702819115173405,5.25,5.25,6.2,4.3,2.0,,1970-01-01,yfinance.info/recommendations
 AUCT,Consumer Cyclical,3.7799999713897705,3.5463378253364963,-6.181538302164721,,,,,,,,yfinance.info/recommendations
-AURA,Consumer Cyclical,12.75,-21.596639579639003,-269.3854084677569,18.975,19.0,20.4,17.5,4.0,,1970-01-01,yfinance.info/recommendations
+AURA,Consumer Cyclical,12.75,-21.596639579639003,-269.3854084677569,18.425,18.65,20.4,16.0,4.0,1.5,1970-01-01,yfinance.info/recommendations
 AWC,Consumer Cyclical,3.140000104904175,-0.4765140252312305,-115.17560539208237,3.3025,3.415,4.1,1.9,12.0,2.16667,1970-01-01,yfinance.info/recommendations
 AXTRART,Real Estate,11.949999809265137,,,14.5,14.5,14.7,14.3,2.0,2.5,1970-01-01,yfinance.info/recommendations
 AYUD,Financial Services,41.5,,,,,,,,,,yfinance.info/recommendations
 B,Industrials,0.0299999993294477,-0.5922365513921103,-2074.1218820987665,,,,,,,,yfinance.info/recommendations
-B-WORK,Unknown,4.08,1.7046844781561257,-58.21851769225182,,,,,,,,yfinance.info/recommendations
+B-WORK,Unknown,5.820000171661377,2.507926531598552,-56.90848010950076,,,,,,,,yfinance.info/recommendations
 B52,Real Estate,0.1599999964237213,,,,,,,,,,yfinance.info/recommendations
 BA,Industrials,18.75,25.379945655466777,35.35971016248948,22.24375,23.025,26.0,11.7,8.0,1.5,1970-01-01,yfinance.info/recommendations
-BAFS,Industrials,9.119999885559082,0.1063141040521269,-98.83427516023912,14.0,14.0,14.0,14.0,1.0,,1970-01-01,yfinance.info/recommendations
+BAFS,Industrials,9.119999885559082,0.1063141040521269,-98.83427516023912,14.0,14.0,14.0,14.0,1.0,,,yfinance.info/recommendations
 BAM,Financial Services,6.21999979019165,-16.492376577038115,-365.1507577708448,6.6125,6.45,8.4,5.5,8.0,3.375,1970-01-01,yfinance.info/recommendations
 BANPU,Utilities,13.25,-0.530460952696175,-104.00347888827301,15.87778,17.0,20.0,6.5,9.0,1.44444,1970-01-01,yfinance.info/recommendations
 BAREIT,Real Estate,11.5,,,,,,,,,,yfinance.info/recommendations
@@ -89,14 +89,14 @@ BBGI,Basic Materials,5.179999828338623,14.312783970389106,176.30858001359496,9.7
 BBIK,Industrials,16.450000762939453,20.559361900842767,24.980917612851293,24.75,24.65,26.2,23.7,6.0,1.0,1970-01-01,yfinance.info/recommendations
 BBL,Financial Services,183.0,,,201.2857,208.0,240.0,123.0,21.0,2.19048,1970-01-01,yfinance.info/recommendations
 BC,Real Estate,0.5,-7.60277381812469,-1620.5547636249378,,,,,,,,yfinance.info/recommendations
-BCH,Healthcare,11.399999618530272,7.885370849767721,-30.83007795061373,12.1125,12.25,15.0,9.7,16.0,2.0625,1970-01-01,yfinance.info/recommendations
-BCP,Energy,40.0,49.628054508968034,24.070136272420086,61.06,64.0,75.0,42.0,15.0,1.71429,1970-01-01,yfinance.info/recommendations
+BCH,Healthcare,11.399999618530272,7.885370849767721,-30.83007795061373,12.1125,12.25,15.0,9.7,16.0,2.125,1970-01-01,yfinance.info/recommendations
+BCP,Energy,40.0,61.56570930520089,53.91427326300222,61.06,64.0,75.0,42.0,15.0,1.71429,1970-01-01,yfinance.info/recommendations
 BCPG,Utilities,6.440000057220459,6.47475068028968,0.5396059434853407,8.86429,8.7,11.5,6.85,7.0,1.57143,1970-01-01,yfinance.info/recommendations
 BCT,Basic Materials,52.0,-10.390675626030191,-119.98206851159652,,,,,,,,yfinance.info/recommendations
 BDMS,Healthcare,20.899999618530277,12.966579215166549,-37.95894999122311,24.79773,24.75,29.8,20.5,22.0,1.40909,1970-01-01,yfinance.info/recommendations
 BE8,Technology,3.7799999713897705,,,5.3,5.3,6.0,4.6,2.0,3.0,1970-01-01,yfinance.info/recommendations
 BEAUTY,Consumer Cyclical,0.2800000011920929,-0.0868376932266045,-131.01346173460544,,,,,,,,yfinance.info/recommendations
-BEC,Communication Services,1.7799999713897705,6.425611156672416,260.98939662653436,2.43333,1.7,4.0,1.6,3.0,4.33333,1970-01-01,yfinance.info/recommendations
+BEC,Communication Services,1.7799999713897705,6.425611156672416,260.98939662653436,2.43333,1.7,4.0,1.6,3.0,,1970-01-01,yfinance.info/recommendations
 BEM,Industrials,6.78000020980835,-4.5430313438686,-167.0063599304375,8.60769,8.5,10.8,7.3,13.0,1.07143,1970-01-01,yfinance.info/recommendations
 BEYOND,Consumer Cyclical,7.380000114440918,15.15824944454403,105.39633075185073,,,,,,,,yfinance.info/recommendations
 BGC,Consumer Cyclical,5.28000020980835,18.54677318052497,251.26462961254634,,,,,,,,yfinance.info/recommendations
@@ -107,10 +107,9 @@ BIG,Consumer Cyclical,0.3000000119209289,0.9910099754241816,230.33664534832835,,
 BIOTEC,Basic Materials,0.2599999904632568,0.5923473115291211,127.82589740626614,,,,,,,,yfinance.info/recommendations
 BIS,Consumer Defensive,2.0199999809265137,1.2072525559611615,-40.23502141780067,,,,,,,,yfinance.info/recommendations
 BIZ,Healthcare,5.860000133514404,10.898552783936616,85.98212518129162,,,,,,,,yfinance.info/recommendations
-BJC,Industrials,21.149999618530277,6.191862311590862,-70.72405473631333,19.84118,20.8,24.5,12.0,17.0,2.33333,1970-01-01,yfinance.info/recommendations
+BJC,Industrials,21.149999618530277,6.191862311590862,-70.72405473631333,19.89412,20.8,24.5,12.0,17.0,2.33333,1970-01-01,yfinance.info/recommendations
 BJCHI,Industrials,2.799999952316284,3.983579733949969,42.27070720678317,,,,,,,,yfinance.info/recommendations
-BKA,Unknown,0.3600000143051147,,,,,,,,,,yfinance.info/recommendations
-BKD,Unknown,1.0800000429153442,3.950448481372075,265.7822522588298,,,,,,,1970-01-01,yfinance.info/recommendations
+BKD,Unknown,1.0800000429153442,3.05797295362838,183.14563260328308,,,,,,,1970-01-01,yfinance.info/recommendations
 BKGI,Healthcare,1.950000047683716,1.6795284016463503,-13.870340483254973,,,,,,,,yfinance.info/recommendations
 BKIH,Financial Services,398.0,,,,,,,,,,yfinance.info/recommendations
 BLA,Financial Services,21.450000762939453,,,28.0,28.0,28.0,28.0,1.0,,1970-01-01,yfinance.info/recommendations
@@ -120,7 +119,7 @@ BLESS,Real Estate,0.1700000017881393,0.2029291864858083,19.370108441943813,,,,,,
 BM,Industrials,1.2699999809265137,0.7428635961504118,-41.50680257424379,,,,,,,,yfinance.info/recommendations
 BOFFICE,Real Estate,4.860000133514404,,,,,,,,,,yfinance.info/recommendations
 BOL,Industrials,4.960000038146973,3.538607401707737,-28.657109385230157,,,,,,,,yfinance.info/recommendations
-BPS,Technology,0.5099999904632568,0.0814736084015892,-84.02478236762654,,,,,,,,yfinance.info/recommendations
+BPS,Technology,0.5099999904632568,0.1062699240020728,-79.16275960994767,,,,,,,,yfinance.info/recommendations
 BR,Consumer Defensive,1.7000000476837158,4.4800226030222525,163.53073396241214,,,,,,,,yfinance.info/recommendations
 BRI,Real Estate,0.959999978542328,,,,,,,,,,yfinance.info/recommendations
 BROCK,Real Estate,1.2200000286102295,0.2070675872573272,-83.02724734414888,,,,,,,,yfinance.info/recommendations
@@ -133,12 +132,12 @@ BTNC,Consumer Cyclical,11.699999809265137,24.35681680211168,108.17792477931248,,
 BTS,Industrials,1.75,0.6630472192417838,-62.11158747189807,2.604,3.0,3.57,1.7,5.0,2.6,1970-01-01,yfinance.info/recommendations
 BTW,Industrials,0.0900000035762786,-0.6957637319566657,-873.0707825661119,,,,,,,,yfinance.info/recommendations
 BUI,Financial Services,11.699999809265137,,,,,,,,,,yfinance.info/recommendations
-BVG,Technology,1.4800000190734863,5.200541973436099,251.38796664960563,,,,,,,,yfinance.info/recommendations
+BVG,Technology,1.4800000190734863,4.7277654303964525,219.44360604509595,,,,,,,,yfinance.info/recommendations
 BWG,Industrials,0.1599999964237213,1.17708585148985,635.678673624856,,,,,,,,yfinance.info/recommendations
 BYD,Financial Services,0.3199999928474426,-0.1352064302164931,-142.25201038706012,,,,,,,,yfinance.info/recommendations
 CAZ,Industrials,1.9800000190734863,28.354430826027496,1332.0419471155137,,,,,,,,yfinance.info/recommendations
-CBG,Consumer Defensive,58.0,32.03703091862268,-44.76373979547813,63.56562,64.25,81.0,48.8,16.0,1.5,1970-01-01,yfinance.info/recommendations
-CCET,Technology,6.199999809265137,0.9802940910768132,-84.18880449622137,8.5,8.3,9.5,7.5,5.0,2.16667,1970-01-01,yfinance.info/recommendations
+CBG,Consumer Defensive,58.0,32.03703091862268,-44.76373979547813,63.94062,64.75,81.0,48.8,16.0,1.5,1970-01-01,yfinance.info/recommendations
+CCET,Technology,6.199999809265137,0.7763576290101021,-87.47810237268185,8.5,8.3,9.5,7.5,5.0,2.16667,1970-01-01,yfinance.info/recommendations
 CCP,Basic Materials,0.25,0.766435269679239,206.57410787169562,,,,,,,,yfinance.info/recommendations
 CEN,Basic Materials,0.4799999892711639,-2.4209982655968902,-604.3746499396708,,,,,,,,yfinance.info/recommendations
 CENTEL,Consumer Cyclical,46.29999923706055,29.83641965067406,-35.55848781355555,49.26579,51.0,58.0,31.0,19.0,1.57895,1970-01-01,yfinance.info/recommendations
@@ -151,13 +150,13 @@ CH,Consumer Defensive,1.350000023841858,-1.8673449711448744,-238.32184727158344,
 CHAO,Consumer Defensive,3.900000095367432,0.8992638826058981,-76.94195229189667,,,,,,,,yfinance.info/recommendations
 CHARAN,Financial Services,20.0,,,,,,,,,,yfinance.info/recommendations
 CHASE,Financial Services,0.4300000071525574,0.5421774852869848,26.087785178717134,,,,,,,,yfinance.info/recommendations
-CHAYO,Financial Services,1.1100000143051147,-4.429373648812804,-499.04266592155795,1.15,1.15,1.15,1.15,1.0,,1970-01-01,yfinance.info/recommendations
+CHAYO,Financial Services,1.1100000143051147,-4.429373648812804,-499.04266592155795,1.15,1.15,1.15,1.15,1.0,,,yfinance.info/recommendations
 CHEWA,Real Estate,0.1099999994039535,-2.3020888585877994,-2192.808064601735,,,,,,,,yfinance.info/recommendations
 CHG,Healthcare,1.75,1.2620230509055443,-27.88439709111175,1.875,1.925,2.15,1.3,12.0,1.75,1970-01-01,yfinance.info/recommendations
 CHIC,Consumer Cyclical,0.2300000041723251,0.5239155571281187,127.78936853217635,,,,,,,,yfinance.info/recommendations
-CHO,Industrials,0.02,-5.939165903866524,-29795.82951933262,,,,,,,,yfinance.info/recommendations
+CHO,Industrials,0.0199999995529651,-5.939165903866524,-29795.83018308624,,,,,,,,yfinance.info/recommendations
 CHOTI,Consumer Defensive,69.0,-365.35796226927096,-629.504293143871,,,,,,,,yfinance.info/recommendations
-CHOW,Basic Materials,1.2,3.282881478740596,173.57345656171634,,,,,,,,yfinance.info/recommendations
+CHOW,Basic Materials,1.2000000476837158,3.282881478740596,173.5734456908843,,,,,,,,yfinance.info/recommendations
 CI,Real Estate,0.3300000131130218,-2.411940903372961,-830.8911537972863,,,,,,,,yfinance.info/recommendations
 CIG,Industrials,0.0299999993294477,-0.1247481315117284,-515.8271143335555,,,,,,,,yfinance.info/recommendations
 CITY,Industrials,0.8899999856948853,,,,,,,,,,yfinance.info/recommendations
@@ -175,18 +174,18 @@ COCOCO,Consumer Defensive,4.71999979019165,1.547323077226331,-67.21772995749427,
 COLOUR,Basic Materials,1.0,0.1773885077875502,-82.26114922124498,,,,,,,,yfinance.info/recommendations
 COM7,Consumer Cyclical,31.799999237060547,11.100091711827671,-65.0940503832109,36.53462,36.5,39.0,33.0,13.0,1.23077,1970-01-01,yfinance.info/recommendations
 COMAN,Consumer Cyclical,0.4399999976158142,-0.862498604686929,-296.022411218288,,,,,,,,yfinance.info/recommendations
-CPALL,Consumer Defensive,51.0,17.357888519648533,-65.96492447127739,62.34091,62.0,74.0,56.0,22.0,1.13043,1970-01-01,yfinance.info/recommendations
+CPALL,Consumer Defensive,51.0,17.357888519648533,-65.96492447127739,62.70455,62.0,74.0,58.0,22.0,1.13043,1970-01-01,yfinance.info/recommendations
 CPANEL,Basic Materials,1.1699999570846558,-4.259614303203386,-464.06961191838576,,,,,,,,yfinance.info/recommendations
 CPAXT,Consumer Defensive,15.850000381469728,-0.5370467870981608,-103.38830772348766,15.82105,16.1,18.7,12.0,19.0,2.38889,1970-01-01,yfinance.info/recommendations
-CPF,Consumer Defensive,19.600000381469727,-18.13751576471127,-192.53834393727297,23.94,24.0,28.0,20.0,15.0,1.66667,1970-01-01,yfinance.info/recommendations
+CPF,Consumer Defensive,19.600000381469727,-18.13751576471127,-192.53834393727297,23.47333,24.0,27.0,20.0,15.0,1.8,1970-01-01,yfinance.info/recommendations
 CPH,Consumer Cyclical,9.960000038146973,54.10561459164804,443.22906008456425,,,,,,,,yfinance.info/recommendations
 CPI,Consumer Defensive,3.319999933242798,4.89543563133281,47.4528834267539,,,,,,,,yfinance.info/recommendations
 CPL,Consumer Cyclical,0.6399999856948853,-0.3423786527637305,-153.49666569007653,,,,,,,,yfinance.info/recommendations
-CPN,Real Estate,65.0,49.6933038401956,-23.548763322776004,77.145,77.5,83.0,71.65,20.0,1.15,1970-01-01,yfinance.info/recommendations
+CPN,Real Estate,65.0,49.6933038401956,-23.548763322776004,77.545,78.5,83.0,71.65,20.0,1.15,1970-01-01,yfinance.info/recommendations
 CPNREIT,Real Estate,12.899999618530272,,,12.58,12.5,14.7,11.4,5.0,2.2,1970-01-01,yfinance.info/recommendations
 CPR,Consumer Cyclical,2.4600000381469727,2.762507661563676,12.297057671778383,,,,,,,,yfinance.info/recommendations
 CPT,Industrials,1.0,0.1171993636081974,-88.28006363918026,,,,,,,,yfinance.info/recommendations
-CPW,Technology,2.5199999809265137,0.7084661600138192,-71.88626327872663,,,,,,,,yfinance.info/recommendations
+CPW,Technology,2.5199999809265137,0.956429316018656,-62.04645542628094,,,,,,,,yfinance.info/recommendations
 CRANE,Industrials,0.2800000011920929,-0.2137510391181957,-176.33965650291287,,,,,,,,yfinance.info/recommendations
 CRC,Consumer Cyclical,32.79999923706055,31.12825958168254,-5.096767360558712,33.65909,35.625,39.0,19.0,22.0,2.04545,1970-01-01,yfinance.info/recommendations
 CRD,Industrials,0.3600000143051147,2.5839631232251343,617.7675057076859,,,,,,,,yfinance.info/recommendations
@@ -206,7 +205,7 @@ DEMCO,Industrials,3.680000066757202,0.5550132775832217,-84.91811773057123,,,,,,,
 DEXON,Energy,1.0700000524520874,,,,,,,,,,yfinance.info/recommendations
 DHOUSE,Real Estate,0.2599999904632568,-0.4135319994573719,-259.0507748560138,,,,,,,,yfinance.info/recommendations
 DIMET,Basic Materials,0.0599999986588954,,,,,,,,,,yfinance.info/recommendations
-DITTO,Technology,11.850000381469728,7.569738849189212,-36.12034932061027,,,,,,,,yfinance.info/recommendations
+DITTO,Technology,11.850000381469728,4.022043462705502,-66.05870604869418,,,,,,,,yfinance.info/recommendations
 DMT,Industrials,12.050000190734863,16.520460102274455,37.09925179069199,13.1,13.1,13.1,13.1,1.0,1.0,1970-01-01,yfinance.info/recommendations
 DOD,Consumer Defensive,0.5699999928474426,-0.3278264562861432,-157.51341410523213,,,,,,,,yfinance.info/recommendations
 DOHOME,Consumer Cyclical,3.299999952316284,-0.6587923771162358,-119.96340565562211,4.09214,4.15,4.6,3.2,14.0,2.23077,1970-01-01,yfinance.info/recommendations
@@ -220,7 +219,7 @@ EA,Utilities,2.5199999809265137,-2.5280335203399678,-200.3187912489785,1.0,1.0,1
 EASON,Basic Materials,1.2400000095367432,2.885669303875809,132.71526465180256,,,,,,,,yfinance.info/recommendations
 EAST,Financial Services,0.6100000143051147,-0.5964729935967061,-197.782455673576,,,,,,,,yfinance.info/recommendations
 EASTW,Utilities,3.240000009536743,1.161033303574629,-64.1656388840371,,,,,,,,yfinance.info/recommendations
-ECF,Consumer Cyclical,0.1,,,,,,,,,,yfinance.info/recommendations
+ECF,Consumer Cyclical,0.1000000014901161,,,,,,,,,,yfinance.info/recommendations
 EFORL,Healthcare,0.1099999994039535,0.1313695489199726,19.426863301647494,,,,,,,,yfinance.info/recommendations
 EGCO,Utilities,132.5,74.53069352192274,-43.750419983454535,147.55,148.5,187.0,100.0,10.0,1.6,1970-01-01,yfinance.info/recommendations
 EKH,Healthcare,5.099999904632568,2.865529324101321,-43.81314945715143,5.3,5.5,6.2,4.2,3.0,2.33333,1970-01-01,yfinance.info/recommendations
@@ -253,7 +252,7 @@ FTI,Industrials,1.950000047683716,3.454574075410489,77.15764056077656,,,,,,,,yfi
 FTREIT,Real Estate,13.100000381469728,,,13.5,13.5,13.5,13.5,1.0,2.0,1970-01-01,yfinance.info/recommendations
 FUTURERT,Real Estate,9.020000457763672,,,,,,,,,,yfinance.info/recommendations
 FVC,Industrials,0.3000000119209289,-0.2167130054664216,-172.2376656183403,,,,,,,,yfinance.info/recommendations
-GABLE,Technology,4.360000133514404,2.141794242218719,-50.876280352489054,4.2,4.2,4.2,4.2,1.0,,,yfinance.info/recommendations
+GABLE,Technology,4.360000133514404,9.532873527986236,118.64388156112753,4.2,4.2,4.2,4.2,1.0,,,yfinance.info/recommendations
 GAHREIT,Real Estate,3.660000085830689,,,,,,,,,,yfinance.info/recommendations
 GBX,Financial Services,0.5600000023841858,1.3918082188333305,148.53718087638256,,,,,,,,yfinance.info/recommendations
 GC,Basic Materials,5.360000133514404,6.03465085516971,12.586766881532817,,,,,,,,yfinance.info/recommendations
@@ -276,10 +275,10 @@ GST,Communication Services,8.359999656677246,-2.2497123932507472,-126.9104364311
 GTB,Industrials,0.7599999904632568,2.124259674776501,179.50785545163777,,,,,,,,yfinance.info/recommendations
 GTV,Utilities,0.0299999993294477,,,,,,,,,,yfinance.info/recommendations
 GULF,Utilities,60.25,-8.381037604251855,-113.91043585767943,79.79412,80.0,91.0,71.0,17.0,1.11765,1970-01-01,yfinance.info/recommendations
-GUNKUL,Utilities,4.460000038146973,2.4487353348700323,-45.09562076399835,5.95714,6.3,8.7,2.4,7.0,1.0,1970-01-01,yfinance.info/recommendations
+GUNKUL,Utilities,4.460000038146973,2.4487353348700323,-45.09562076399835,5.95714,6.3,8.7,2.4,7.0,,1970-01-01,yfinance.info/recommendations
 GVREIT,Real Estate,6.880000114440918,,,,,,,,,,yfinance.info/recommendations
 GYT,Consumer Cyclical,180.0,409.2743796890452,127.37465538280289,,,,,,,,yfinance.info/recommendations
-HANA,Technology,46.900001525878906,4.438421065428463,-90.53641594664045,60.80556,60.5,72.0,40.0,18.0,1.22222,1970-01-01,yfinance.info/recommendations
+HANA,Technology,46.900001525878906,4.92011017330442,-89.5093603129425,60.80556,60.5,72.0,40.0,18.0,1.22222,1970-01-01,yfinance.info/recommendations
 HANN,Healthcare,0.699999988079071,0.7553345434748603,7.904936619733018,,,,,,,,yfinance.info/recommendations
 HARN,Industrials,1.9900000095367432,3.454457996784679,73.59085327787764,,,,,,,,yfinance.info/recommendations
 HENG,Financial Services,0.8199999928474426,3.260926030512141,297.67390962877994,,,,,,,,yfinance.info/recommendations
@@ -289,10 +288,10 @@ HMPRO,Consumer Cyclical,6.320000171661377,5.236533927453734,-17.14345276548981,7
 HPT,Consumer Cyclical,0.209999993443489,0.0800115459178104,-61.89926265910026,,,,,,,,yfinance.info/recommendations
 HTC,Consumer Defensive,15.399999618530272,20.358049638824923,32.19513079941123,,,,,,,,yfinance.info/recommendations
 HTECH,Industrials,4.699999809265137,5.651482219458877,20.244307421418995,,,,,,,,yfinance.info/recommendations
-HUMAN,Technology,4.519999980926514,9.03698722636013,99.9333465596104,7.5,7.5,7.5,7.5,1.0,1.0,1970-01-01,yfinance.info/recommendations
+HUMAN,Technology,4.519999980926514,14.001459918787305,209.7668136697043,7.5,7.5,7.5,7.5,1.0,1.0,1970-01-01,yfinance.info/recommendations
 HYDRO,Industrials,0.050000000745058,,,,,,,,,,yfinance.info/recommendations
 HYDROGEN,Real Estate,8.880000114440918,,,,,,,,,,yfinance.info/recommendations
-I2,Technology,0.6100000143051147,0.0586921563683777,-90.37833524721518,,,,,,,,yfinance.info/recommendations
+I2,Technology,0.6100000143051147,2.6244035782833044,330.23008471121267,,,,,,,,yfinance.info/recommendations
 ICC,Consumer Cyclical,23.299999237060547,,,,,,,,,,yfinance.info/recommendations
 ICHI,Consumer Defensive,15.100000381469728,14.340576220669186,-5.029298951094628,17.21667,17.15,18.8,16.0,6.0,1.0,1970-01-01,yfinance.info/recommendations
 ICN,Communication Services,1.9600000381469729,-5.390367967235726,-375.01876848593827,,,,,,,,yfinance.info/recommendations
@@ -300,27 +299,27 @@ IDG,Technology,1.2300000190734863,0.5365727706823189,-56.376198181972434,,,,,,,,
 IFS,Financial Services,1.9900000095367432,-1.185091747881842,-159.55234885439634,,,,,,,,yfinance.info/recommendations
 IHL,Consumer Cyclical,1.2300000190734863,-0.0523367324884251,-104.25501883551583,,,,,,,,yfinance.info/recommendations
 IIG,Technology,1.1799999475479126,,,,,,,,,,yfinance.info/recommendations
-III,Industrials,4.380000114440918,4.581359834340287,4.597253758863681,6.45,6.45,7.4,5.5,2.0,1.0,1970-01-01,yfinance.info/recommendations
-ILINK,Technology,4.739999771118164,2.249380058043876,-52.544722222354714,7.0,7.0,7.0,7.0,1.0,,1970-01-01,yfinance.info/recommendations
+III,Industrials,4.380000114440918,4.581359834340287,4.597253758863681,6.45,6.45,7.4,5.5,2.0,,1970-01-01,yfinance.info/recommendations
+ILINK,Technology,4.739999771118164,,,7.0,7.0,7.0,7.0,1.0,,1970-01-01,yfinance.info/recommendations
 ILM,Consumer Cyclical,14.399999618530272,27.624923486558032,91.83975151644869,14.6,14.6,15.0,14.2,2.0,3.0,1970-01-01,yfinance.info/recommendations
 IMH,Healthcare,3.059999942779541,-0.8523235918132972,-127.85371267161175,,,,,,,,yfinance.info/recommendations
 IMPACT,Real Estate,13.100000381469728,,,14.4,14.4,14.4,14.4,1.0,2.0,1970-01-01,yfinance.info/recommendations
 IND,Industrials,0.6899999976158142,-0.1494764091469073,-121.66324777730426,,,,,,,,yfinance.info/recommendations
-INET,Technology,3.859999895095825,1.661353145232406,-56.959761907165486,5.85,5.85,5.85,5.85,1.0,,1970-01-01,yfinance.info/recommendations
+INET,Technology,3.859999895095825,2.520894193214426,-34.691858504523495,5.85,5.85,5.85,5.85,1.0,,,yfinance.info/recommendations
 INETREIT,Real Estate,12.449999809265137,,,14.55,14.55,14.6,14.5,2.0,,1970-01-01,yfinance.info/recommendations
-INGRS,Consumer Cyclical,0.09,0.4026402262750322,347.37802919448023,,,,,,,,yfinance.info/recommendations
+INGRS,Consumer Cyclical,0.0900000035762786,0.4026402262750322,347.3780114172757,,,,,,,,yfinance.info/recommendations
 INOX,Basic Materials,3.660000085830689,0.9406519910087238,-74.29912653143478,,,,,,,,yfinance.info/recommendations
-INSET,Technology,3.3399999141693115,0.9918526240193468,-70.30381288898836,5.235,5.235,5.4,5.07,2.0,1.0,1970-01-01,yfinance.info/recommendations
+INSET,Technology,3.3399999141693115,0.885582700017274,-73.48554722231104,5.235,5.235,5.4,5.07,2.0,1.0,1970-01-01,yfinance.info/recommendations
 INSURE,Financial Services,43.0,,,,,,,,,,yfinance.info/recommendations
 IP,Healthcare,4.840000152587891,3.574205889697909,-26.1527732021491,,,,,,3.0,1970-01-01,yfinance.info/recommendations
 IRC,Consumer Cyclical,13.100000381469728,31.70377108703291,142.01351270095128,,,,,,,,yfinance.info/recommendations
 IRCP,Technology,0.2899999916553497,,,,,,,,,,yfinance.info/recommendations
 IROYAL,Industrials,3.440000057220459,3.588423888235006,4.314646178653686,,,,,,,,yfinance.info/recommendations
-IRPC,Energy,2.200000047683716,2.302515020044912,4.6597713699656405,2.49733,2.8,3.2,1.25,15.0,3.13333,1970-01-01,yfinance.info/recommendations
+IRPC,Energy,2.200000047683716,2.550478176049749,15.93082367134657,2.49733,2.8,3.2,1.25,15.0,3.13333,1970-01-01,yfinance.info/recommendations
 ISSARA,Unknown,4.820000171661377,22.61822549534122,369.25777364744533,,,,,,,,yfinance.info/recommendations
-IT,Technology,6.320000171661377,3.32624862126488,-47.3694852702751,,,,,,,,yfinance.info/recommendations
-ITC,Consumer Defensive,17.200000762939453,12.905865107666054,-24.965903865108537,21.70278,22.0,25.0,17.55,18.0,,1970-01-01,yfinance.info/recommendations
-ITD,Industrials,0.3100000023841858,-5.183254005532627,-1772.0174082802018,0.54,0.54,0.54,0.54,1.0,,1970-01-01,yfinance.info/recommendations
+IT,Technology,6.320000171661377,3.471484184067714,-45.07145427568645,,,,,,,,yfinance.info/recommendations
+ITC,Consumer Defensive,17.200000762939453,12.905865107666054,-24.965903865108537,21.70278,22.0,25.0,17.55,18.0,1.05556,1970-01-01,yfinance.info/recommendations
+ITD,Industrials,0.3100000023841858,-5.183254005532627,-1772.0174082802018,0.54,0.54,0.54,0.54,1.0,,,yfinance.info/recommendations
 ITEL,Communication Services,1.309999942779541,-0.7456991773217263,-156.92360380867737,1.65,1.65,2.0,1.3,2.0,1.5,1970-01-01,yfinance.info/recommendations
 ITNS,Technology,1.909999966621399,7.564424688634324,296.0431843365444,,,,,,,,yfinance.info/recommendations
 ITTHI,Consumer Cyclical,1.0299999713897705,-0.1169307426405785,-111.35249960083055,,,,,,,,yfinance.info/recommendations
@@ -340,14 +339,14 @@ JSP,Consumer Defensive,1.5399999618530271,-0.2226860980968823,-114.4601365982459
 JTS,Communication Services,11.75,2.023337212519955,-82.7801088296174,,,,,,,,yfinance.info/recommendations
 JUBILE,Consumer Cyclical,7.440000057220459,13.256874146999708,78.18379092798556,,,,,,,,yfinance.info/recommendations
 K,Industrials,1.0499999523162842,1.2758959360933546,21.51390419387613,,,,,,,,yfinance.info/recommendations
-KAMART,Consumer Defensive,6.480000019073486,5.207034052747497,-19.644536459553876,7.8,7.8,7.8,7.8,1.0,,1970-01-01,yfinance.info/recommendations
+KAMART,Consumer Defensive,6.480000019073486,5.208754463868347,-19.61798690529792,7.8,7.8,7.8,7.8,1.0,,1970-01-01,yfinance.info/recommendations
 KASET,Consumer Defensive,0.4900000095367431,-1.7075827744140857,-448.48627371017244,,,,,,,,yfinance.info/recommendations
 KBANK,Financial Services,253.0,,,268.635,270.0,310.0,210.0,20.0,1.6,1970-01-01,yfinance.info/recommendations
 KBS,Consumer Defensive,6.28000020980835,15.418765373448192,145.52173341278814,,,,,,,,yfinance.info/recommendations
 KC,Real Estate,0.0099999997764825,-0.3205567226185688,-3305.567297835727,,,,,,,,yfinance.info/recommendations
 KCAR,Industrials,4.639999866485596,33.74939362295711,627.3576421138864,,,,,,,,yfinance.info/recommendations
 KCC,Financial Services,2.3399999141693115,3.92416118342833,67.69920202417563,,,,,,,,yfinance.info/recommendations
-KCE,Technology,57.75,3.5646827646535915,-93.82738915211499,75.01667,71.25,104.0,53.0,15.0,1.66667,1970-01-01,yfinance.info/recommendations
+KCE,Technology,57.75,3.074130090618694,-94.67683101191568,75.01667,71.25,104.0,53.0,15.0,1.66667,1970-01-01,yfinance.info/recommendations
 KCG,Consumer Defensive,11.699999809265137,15.98853361049743,36.654135650807774,13.4,13.3,15.0,12.0,4.0,1.0,1970-01-01,yfinance.info/recommendations
 KCM,Industrials,0.25,0.2153702136348526,-13.851914546058964,,,,,,,,yfinance.info/recommendations
 KDH,Healthcare,84.0,113.9170225369998,35.615503020237846,,,,,,,,yfinance.info/recommendations
@@ -357,9 +356,9 @@ KIAT,Industrials,0.3199999928474426,0.4081871809418273,27.558496895475628,,,,,,,
 KISS,Consumer Defensive,3.5999999046325684,4.366399874652678,21.288888620077103,,,,,,,,yfinance.info/recommendations
 KJL,Industrials,6.059999942779541,2.784524737671665,-54.05074646924029,8.2,8.2,8.2,8.2,1.0,,1970-01-01,yfinance.info/recommendations
 KK,Consumer Defensive,0.8799999952316284,2.203232345407511,150.36731333476757,,,,,,,,yfinance.info/recommendations
-KKP,Financial Services,109.5,,,126.125,130.0,152.0,56.0,16.0,1.82353,1970-01-01,yfinance.info/recommendations
+KKP,Financial Services,109.5,,,130.4375,130.0,152.0,99.0,16.0,1.82353,1970-01-01,yfinance.info/recommendations
 KLINIQ,Consumer Cyclical,36.79999923706055,38.869972452216096,5.624927331712878,42.4625,42.425,51.0,34.0,4.0,1.0,1970-01-01,yfinance.info/recommendations
-KPNREIT,Real Estate,2.02,,,,,,,,,,yfinance.info/recommendations
+KPNREIT,Real Estate,2.0199999809265137,,,,,,,,,,yfinance.info/recommendations
 KSL,Consumer Defensive,1.4600000381469729,-2.6106128388314067,-278.809093878161,,,,,,,,yfinance.info/recommendations
 KTB,Financial Services,43.5,,,47.715,47.5,55.0,34.5,20.0,1.75,1970-01-01,yfinance.info/recommendations
 KTBSTMR,Real Estate,6.360000133514404,,,,,,,,,,yfinance.info/recommendations
@@ -372,7 +371,7 @@ KWC,Real Estate,245.0,265.4730679736069,8.356354274941582,,,,,,,,yfinance.info/r
 KWM,Industrials,0.7099999785423279,2.1315321902276168,200.21581051365365,,,,,,,,yfinance.info/recommendations
 KYE,Consumer Cyclical,278.0,243.46778603366403,-12.421659700120854,,,,,,,,yfinance.info/recommendations
 LALIN,Real Estate,4.059999942779541,-1.9179510574915288,-147.24017449562987,,,,,,,,yfinance.info/recommendations
-LANNA,Energy,14.699999809265137,7.57978026072545,-48.43686830561688,,,,,,,,yfinance.info/recommendations
+LANNA,Energy,14.699999809265137,8.11193753215823,-44.81675076590527,,,,,,,,yfinance.info/recommendations
 LDC,Healthcare,0.2300000041723251,0.0523881777765778,-77.22253181468358,,,,,,,,yfinance.info/recommendations
 LEE,Consumer Defensive,2.4200000762939453,2.264696171124146,-6.417516540232354,,,,,,,,yfinance.info/recommendations
 LEO,Industrials,1.75,-1.0231719811558675,-158.46697035176385,,,,,,,,yfinance.info/recommendations
@@ -391,15 +390,15 @@ LTMH,Communication Services,11.600000381469728,2.066404195422592,-82.18617131492
 LTS,Consumer Cyclical,1.4800000190734863,0.1367413966563632,-90.76071656120881,,,,,,,,yfinance.info/recommendations
 M,Consumer Cyclical,19.799999237060547,20.940481941563064,5.76001388105018,23.75,23.75,24.0,23.5,2.0,2.66667,1970-01-01,yfinance.info/recommendations
 M-CHAI,Healthcare,18.899999618530277,21.914806175209243,15.95135776470141,,,,,,,,yfinance.info/recommendations
-MADAME,Consumer Defensive,1.3899999856948853,-0.5494327903718105,-139.5275392824655,,,,,,,,yfinance.info/recommendations
+MADAME,Consumer Defensive,1.3899999856948853,-0.552479603825766,-139.7467344972361,,,,,,,,yfinance.info/recommendations
 MAGURO,Consumer Cyclical,16.149999618530273,25.886288642257828,60.28662076596137,23.04,23.5,25.0,20.6,5.0,1.0,1970-01-01,yfinance.info/recommendations
-MAJOR,Communication Services,9.15999984741211,22.976036521659854,150.8300972095656,8.8625,8.925,11.1,6.5,4.0,,1970-01-01,yfinance.info/recommendations
+MAJOR,Communication Services,9.15999984741211,23.04503831112862,151.58339186696958,8.8625,8.925,11.1,6.5,4.0,,1970-01-01,yfinance.info/recommendations
 MALEE,Consumer Defensive,3.4800000190734863,5.51313780800292,58.42349936166769,4.0,4.0,4.1,3.9,2.0,,1970-01-01,yfinance.info/recommendations
 MANRIN,Consumer Cyclical,19.049999237060547,32.20246994817575,69.04184376830796,,,,,,,,yfinance.info/recommendations
 MASTEC,Industrials,1.4800000190734863,0.408251807816413,-72.41541874627893,,,,,,,,yfinance.info/recommendations
 MASTER,Healthcare,7.360000133514404,10.319550039699818,40.211275169803926,9.45,9.3,10.1,9.1,4.0,2.25,1970-01-01,yfinance.info/recommendations
 MATCH,Communication Services,0.550000011920929,0.1315707064295467,-76.07805389494027,,,,,,,,yfinance.info/recommendations
-MATI,Communication Services,3.04,-4.107749803571196,-235.12334880168407,,,,,,,,yfinance.info/recommendations
+MATI,Communication Services,3.039999961853028,-4.107749803571196,-235.12335049725866,,,,,,,,yfinance.info/recommendations
 MBAX,Consumer Cyclical,1.8200000524520876,4.070227857172356,123.63888680599405,,,,,,,,yfinance.info/recommendations
 MBK,Industrials,19.850000381469727,28.8230567070705,45.204313114156186,,,,,,,,yfinance.info/recommendations
 MC,Consumer Cyclical,10.899999618530272,14.04847802674665,28.885124022058562,11.1,11.1,11.1,11.1,1.0,3.0,1970-01-01,yfinance.info/recommendations
@@ -407,45 +406,44 @@ MCA,Communication Services,1.1699999570846558,1.1401809170150503,-2.548635996868
 MCOT,Communication Services,4.079999923706055,2.5330413381438097,-37.91565231592137,,,,,,,,yfinance.info/recommendations
 MCS,Basic Materials,7.760000228881836,15.62381957060417,101.3378751260096,,,,,,,,yfinance.info/recommendations
 MDX,Real Estate,3.119999885559082,7.385098342007233,136.70187861830243,,,,,,,,yfinance.info/recommendations
-MEB,Technology,9.859999656677246,48.58149234794366,392.7129212935013,23.0,23.0,23.0,23.0,1.0,,1970-01-01,yfinance.info/recommendations
+MEB,Technology,9.859999656677246,36.218397862715,267.32656312201493,23.0,23.0,23.0,23.0,1.0,,1970-01-01,yfinance.info/recommendations
 MEDEZE,Healthcare,5.71999979019165,2.1559524133817782,-62.308522859062165,7.95,7.95,9.3,6.6,2.0,,1970-01-01,yfinance.info/recommendations
-MEGA,Healthcare,36.09999847412109,35.5711669222426,-1.4649074078426678,42.68571,44.0,45.0,35.0,7.0,1.42857,1970-01-01,yfinance.info/recommendations
+MEGA,Healthcare,36.09999847412109,35.5711669222426,-1.4649074078426678,42.68571,44.0,45.0,35.0,7.0,,1970-01-01,yfinance.info/recommendations
 MENA,Industrials,0.8299999833106995,1.1077707251797984,33.46635511498789,,,,,,,,yfinance.info/recommendations
 META,Utilities,0.1700000017881393,-16.77426258672464,-9967.21318252066,,,,,,,,yfinance.info/recommendations
-METCO,Technology,316.0,1032.2415006647389,226.65870274200594,,,,,,,,yfinance.info/recommendations
+METCO,Technology,316.0,2460.801906521353,678.734780544732,,,,,,,,yfinance.info/recommendations
 MFC,Financial Services,23.899999618530277,34.95979964947222,46.2753146755994,,,,,,,,yfinance.info/recommendations
-MFEC,Technology,6.659999847412109,2.430630498091012,-63.50404573904777,,,,,,,,yfinance.info/recommendations
+MFEC,Technology,6.659999847412109,6.238590864434749,-6.3274623518363615,,,,,,,,yfinance.info/recommendations
 MGC,Consumer Cyclical,6.300000190734863,27.690459390567412,339.5310881306094,8.04,8.04,8.04,8.04,1.0,1.0,1970-01-01,yfinance.info/recommendations
-MGI,Unknown,3.0,0.4389387201524519,-85.36870932825161,,,,,,,,yfinance.info/recommendations
+MGI,Unknown,3.0,,,,,,,,,,yfinance.info/recommendations
 MGT,Basic Materials,2.0999999046325684,3.78413818749058,80.19706473047107,2.7,2.7,2.7,2.7,1.0,,1970-01-01,yfinance.info/recommendations
 MICRO,Financial Services,1.2000000476837158,3.854637116151967,221.21974691520464,2.1,2.1,2.1,2.1,1.0,1.0,1970-01-01,yfinance.info/recommendations
 MIDA,Financial Services,0.449999988079071,,,,,,,,,,yfinance.info/recommendations
 MII,Real Estate,6.099999904632568,,,,,,,,,,yfinance.info/recommendations
-MILL,Basic Materials,0.01,,,,,,,,,,yfinance.info/recommendations
+MILL,Basic Materials,0.0099999997764825,,,,,,,,,,yfinance.info/recommendations
 MINT,Consumer Cyclical,22.350000381469727,29.090975433418105,30.160961686324118,30.67647,32.0,36.0,21.0,17.0,1.38889,1970-01-01,yfinance.info/recommendations
-MIPF,Real Estate,9.98,,,,,,,,,,yfinance.info/recommendations
+MIPF,Real Estate,9.979999542236328,,,,,,,,,,yfinance.info/recommendations
 MITSIB,Consumer Cyclical,0.6000000238418579,1.0378339177377685,72.97231274965924,,,,,,,,yfinance.info/recommendations
 MJD,Real Estate,0.270000010728836,-12.7979919140613,-4839.996816857339,,,,,,,,yfinance.info/recommendations
 MJLF,Unknown,6.099999904632568,13.65723732956848,123.88914005058692,,,,,,,,yfinance.info/recommendations
 MK,Real Estate,0.550000011920929,-7.241267974933661,-1416.594148724256,,,,,,,,yfinance.info/recommendations
 ML,Financial Services,0.4699999988079071,,,,,,,,,,yfinance.info/recommendations
-MMM,Unknown,2.299999952316284,4.654162149777564,102.35488027251695,,,,,,,,yfinance.info/recommendations
 MNIT,Real Estate,1.950000047683716,,,,,,,,,,yfinance.info/recommendations
 MODERN,Consumer Cyclical,1.899999976158142,3.267096972643356,71.95247440210635,,,,,,,,yfinance.info/recommendations
 MONO,Communication Services,0.3499999940395355,0.2495852306742196,-28.68993287867691,,,,,,,,yfinance.info/recommendations
 MOONG,Consumer Defensive,2.2799999713897705,2.2539353727011173,-1.1431841673561753,,,,,,,,yfinance.info/recommendations
 MORE,Utilities,0.0799999982118606,,,,,,,,,,yfinance.info/recommendations
-MOSHI,Consumer Cyclical,34.70000076293945,31.086017881252246,-10.41493602947421,49.77273,50.0,55.0,44.5,11.0,1.08333,1970-01-01,yfinance.info/recommendations
+MOSHI,Consumer Cyclical,34.70000076293945,31.086017881252246,-10.41493602947421,49.875,50.5,55.0,44.5,12.0,1.08333,1970-01-01,yfinance.info/recommendations
 MOTHER,Consumer Cyclical,0.9200000166893004,0.9430732449677752,2.5079595499906406,,,,,,,,yfinance.info/recommendations
 MPJ,Industrials,4.71999979019165,2.63790130648023,-44.1122579716657,,,,,,,,yfinance.info/recommendations
-MRDIYT,Consumer Cyclical,8.960000038146973,7.154039258308501,-20.155812189170085,11.30667,11.3,13.0,10.0,15.0,,1970-01-01,yfinance.info/recommendations
-MSC,Technology,5.300000190734863,1.659808689003576,-68.68285605149312,,,,,,,,yfinance.info/recommendations
+MRDIYT,Consumer Cyclical,8.960000038146973,7.154039258308501,-20.155812189170085,11.30667,11.3,13.0,10.0,15.0,1.33333,1970-01-01,yfinance.info/recommendations
+MSC,Technology,5.300000190734863,1.6294721680317843,-69.25524321904123,,,,,,,,yfinance.info/recommendations
 MST,Financial Services,7.440000057220459,-6.296974055897035,-184.63674741219756,,,,,,,,yfinance.info/recommendations
 MTC,Financial Services,28.799999237060547,,,41.78235,42.0,58.0,27.0,17.0,1.70588,1970-01-01,yfinance.info/recommendations
 MTI,Financial Services,18.799999237060547,,,,,,,,,,yfinance.info/recommendations
 MTW,Consumer Cyclical,0.800000011920929,-0.4992165373606699,-162.40206624022048,,,,,,,,yfinance.info/recommendations
-MUD,Consumer Cyclical,0.66,-2.9906505415510507,-553.1288699319773,,,,,,,,yfinance.info/recommendations
-MVP,Communication Services,0.06,,,,,,,,,,yfinance.info/recommendations
+MUD,Consumer Cyclical,0.6600000262260437,-2.9906505415510507,-553.1288519262546,,,,,,,,yfinance.info/recommendations
+MVP,Communication Services,0.0599999986588954,,,,,,,,,,yfinance.info/recommendations
 NAM,Healthcare,3.039999961853028,2.080052236100619,-31.57722821704492,,,,,,,,yfinance.info/recommendations
 NAT,Technology,2.259999990463257,,,,,,,,,,yfinance.info/recommendations
 NATION,Communication Services,0.0199999995529651,-0.0023510045331687,-111.75502292858877,,,,,,,,yfinance.info/recommendations
@@ -456,18 +454,18 @@ NCL,Industrials,0.050000000745058,-1.271562003088194,-2643.123968280891,,,,,,,,y
 NCP,Industrials,0.8399999737739563,0.179458587756709,-78.6358817428962,,,,,,,,yfinance.info/recommendations
 NDR,Consumer Cyclical,1.440000057220459,2.6019303979364268,80.68960378784766,,,,,,,,yfinance.info/recommendations
 NEO,Consumer Defensive,21.0,-0.0375254944784515,-100.17869283084977,28.975,29.75,32.4,24.0,4.0,1.5,1970-01-01,yfinance.info/recommendations
-NEP,Consumer Cyclical,0.18,,,,,,,,,,yfinance.info/recommendations
+NEP,Consumer Cyclical,0.1800000071525573,,,,,,,,,,yfinance.info/recommendations
 NER,Basic Materials,4.440000057220459,4.628862763518886,4.25366450145182,5.93,6.0,7.2,5.0,5.0,,1970-01-01,yfinance.info/recommendations
-NETBAY,Technology,9.899999618530272,51.05986664828169,415.75624864379444,9.7,9.7,9.7,9.7,1.0,3.0,1970-01-01,yfinance.info/recommendations
+NETBAY,Technology,9.899999618530272,40.65878270140949,310.69479058672516,9.7,9.7,9.7,9.7,1.0,3.0,1970-01-01,yfinance.info/recommendations
 NEW,Healthcare,92.75,85.49306858519951,-7.824184813801067,,,,,,,,yfinance.info/recommendations
 NEX,Industrials,0.7799999713897705,-1.273335249373687,-263.2481148819676,,,,,,,,yfinance.info/recommendations
-NFC,Basic Materials,1.23,1.3555170359117668,10.204637065997298,,,,,,,,yfinance.info/recommendations
+NFC,Basic Materials,1.2300000190734863,1.3555170359117668,10.204635357065097,,,,,,,,yfinance.info/recommendations
 NKI,Financial Services,16.5,,,,,,,,,,yfinance.info/recommendations
 NKT,Healthcare,3.700000047683716,0.0329713891901635,-99.1088813847231,4.7,4.7,4.7,4.7,1.0,1.0,1970-01-01,yfinance.info/recommendations
 NL,Industrials,0.5799999833106995,0.3339867792487269,-42.41607088636519,,,,,,,,yfinance.info/recommendations
 NNCL,Utilities,1.7899999618530271,3.029603015407177,69.25156871349314,,,,,,,,yfinance.info/recommendations
 NOBLE,Real Estate,1.159999966621399,1.5449012812840517,33.18114877052207,,,,,,,,yfinance.info/recommendations
-NOVA,Energy,4.8,,,,,,,,,,yfinance.info/recommendations
+NOVA,Energy,4.800000190734863,,,,,,,,,,yfinance.info/recommendations
 NPK,Consumer Cyclical,12.5,31.328204499449388,150.6256359955951,,,,,,,,yfinance.info/recommendations
 NRF,Consumer Defensive,0.1800000071525573,-1.806492796817884,-1103.6070694635075,,,,,,,,yfinance.info/recommendations
 NSL,Consumer Defensive,22.700000762939453,15.09631843329673,-33.49639680213875,29.125,28.75,32.0,27.0,4.0,1.0,1970-01-01,yfinance.info/recommendations
@@ -477,18 +475,18 @@ NTV,Healthcare,18.700000762939453,32.51149073406657,73.85823212638249,,,,,,,,yfi
 NUT,Consumer Defensive,4.78000020980835,7.773691982046333,62.629532235062655,,,,,,,,yfinance.info/recommendations
 NV,Consumer Defensive,0.5099999904632568,-0.609654346236864,-219.5400701249203,,,,,,,,yfinance.info/recommendations
 NVD,Real Estate,0.7900000214576721,,,,,,,,,,yfinance.info/recommendations
-NWR,Industrials,0.04,-4.543423716947598,-11458.559292368995,,,,,,,,yfinance.info/recommendations
+NWR,Industrials,0.0399999991059303,-4.543423716947598,-11458.559546252593,,,,,,,,yfinance.info/recommendations
 NYT,Industrials,3.940000057220459,9.168659651567843,132.7070943759334,,,,,,,,yfinance.info/recommendations
-OCC,Consumer Defensive,9.84,0.6899637423298164,-92.98817335030675,,,,,,,,yfinance.info/recommendations
+OCC,Consumer Defensive,9.84000015258789,0.6899637423298164,-92.98817345903844,,,,,,,,yfinance.info/recommendations
 OGC,Consumer Cyclical,8.180000305175781,-13.83175110210513,-269.0923054532563,,,,,,,,yfinance.info/recommendations
 OHTL,Consumer Cyclical,273.0,434.4192697213184,59.127937626856564,,,,,,,,yfinance.info/recommendations
-OKJ,Consumer Defensive,3.0999999046325684,0.5565590940906692,-82.0464802834684,7.4345,7.4345,9.439,5.43,2.0,,1970-01-01,yfinance.info/recommendations
+OKJ,Consumer Defensive,3.0999999046325684,0.5565590940906692,-82.0464802834684,7.4345,7.4345,9.439,5.43,2.0,,,yfinance.info/recommendations
 ONEE,Communication Services,2.8399999141693115,8.660779076265039,204.9570189440756,3.244,3.3,3.9,2.5,5.0,2.2,1970-01-01,yfinance.info/recommendations
 ONSENS,Consumer Cyclical,0.6899999976158142,0.9336478806415334,35.31128751704433,3.0,3.0,3.0,3.0,1.0,,,yfinance.info/recommendations
-OR,Energy,12.399999618530272,3.492279351743669,-71.8364559743624,13.74375,14.0,17.3,10.0,16.0,2.125,1970-01-01,yfinance.info/recommendations
+OR,Energy,12.399999618530272,3.4843368218352118,-71.90050863688495,13.74375,14.0,17.3,10.0,16.0,2.125,1970-01-01,yfinance.info/recommendations
 ORI,Real Estate,1.3899999856948853,-5.702060652363535,-510.2201950392809,1.8175,1.86,2.3,1.25,4.0,2.75,1970-01-01,yfinance.info/recommendations
 ORN,Real Estate,0.6299999952316284,0.2141729026772801,-66.00430090502836,1.0,1.0,1.0,1.0,1.0,,,yfinance.info/recommendations
-OSP,Consumer Defensive,19.549999237060547,22.827102474600608,16.762677061018607,20.63684,21.1,22.5,16.0,19.0,2.0,1970-01-01,yfinance.info/recommendations
+OSP,Consumer Defensive,19.549999237060547,22.827102474600608,16.762677061018607,20.84737,21.5,22.5,16.0,19.0,2.0,1970-01-01,yfinance.info/recommendations
 PACO,Consumer Cyclical,1.3300000429153442,1.78091633835321,33.90347976602036,,,,,,,,yfinance.info/recommendations
 PAF,Consumer Cyclical,0.7200000286102295,-0.0744087859198084,-110.33455318931513,,,,,,,,yfinance.info/recommendations
 PANEL,Industrials,1.25,-0.6528739622518451,-152.2299169801476,,,,,,,,yfinance.info/recommendations
@@ -500,7 +498,7 @@ PCE,Consumer Defensive,2.1600000858306885,-6.190776753413571,-386.6100234913988,
 PCSGH,Consumer Cyclical,2.720000028610229,4.80544530922892,76.67078156922813,,,,,,,,yfinance.info/recommendations
 PDG,Consumer Cyclical,3.259999990463257,4.444145882679389,36.32349373252179,,,,,,,,yfinance.info/recommendations
 PDJ,Consumer Cyclical,1.4600000381469729,-0.6191824547285967,-142.40975606510676,,,,,,,,yfinance.info/recommendations
-PEACE,Real Estate,1.78,-0.2359699331544334,-113.25673781766478,,,,,,,,yfinance.info/recommendations
+PEACE,Real Estate,1.7799999713897705,-0.2359699331544334,-113.25673803074253,,,,,,,,yfinance.info/recommendations
 PEER,Industrials,0.1199999973177909,-1.4366455417902266,-1297.2046449181323,,,,,,,,yfinance.info/recommendations
 PERM,Basic Materials,0.2000000029802322,-2.99996707088924,-1599.9835130931242,,,,,,,,yfinance.info/recommendations
 PF,Real Estate,0.0199999995529651,1060.4605510461188,5302202.873746315,,,,,,,,yfinance.info/recommendations
@@ -508,10 +506,10 @@ PG,Consumer Cyclical,6.5,3.0376014733952017,-53.26766964007382,,,,,,,,yfinance.i
 PHAT,Consumer Defensive,1.3300000429153442,,,,,,,,,,yfinance.info/recommendations
 PHG,Healthcare,9.239999771118164,11.90817888611764,28.876398063769535,,,,,,,,yfinance.info/recommendations
 PHOL,Industrials,3.359999895095825,4.455493480759357,32.60397678174003,,,,,,,,yfinance.info/recommendations
-PICO,Communication Services,4.2,2.057797589966724,-51.004819286506574,,,,,,,,yfinance.info/recommendations
+PICO,Communication Services,4.199999809265137,2.057797589966724,-51.00481706148526,,,,,,,,yfinance.info/recommendations
 PIMO,Industrials,1.0399999618530271,2.2044439681080736,111.96577393909615,,,,,,,,yfinance.info/recommendations
 PIN,Real Estate,4.0,1.581496700889811,-60.46258247775472,5.34,5.34,5.6,5.08,2.0,1.0,1970-01-01,yfinance.info/recommendations
-PIS,Technology,5.079999923706055,2.7241249120297395,-46.375493052323,7.1,7.1,7.1,7.1,1.0,,1970-01-01,yfinance.info/recommendations
+PIS,Technology,5.079999923706055,1.9060241640149,-62.479838727548994,7.1,7.1,7.1,7.1,1.0,,1970-01-01,yfinance.info/recommendations
 PJW,Consumer Cyclical,1.649999976158142,3.182954115881051,92.90631284081819,,,,,,,,yfinance.info/recommendations
 PK,Industrials,0.4000000059604645,-0.3630050022143087,-190.7512492012782,,,,,,,,yfinance.info/recommendations
 PL,Industrials,1.1200000047683716,0.7999059690857298,-28.579824492843713,,,,,,,,yfinance.info/recommendations
@@ -519,7 +517,7 @@ PLANB,Communication Services,7.739999771118164,7.275838497396833,-5.996915858490
 PLANET,Technology,0.3899999856948852,,,,,,,,,,yfinance.info/recommendations
 PLAT,Real Estate,1.5399999618530271,3.873944716086148,151.55485792511115,,,,,,,,yfinance.info/recommendations
 PLE,Industrials,0.050000000745058,-2.3197133342472025,-4739.426599361567,,,,,,,,yfinance.info/recommendations
-PLT,Energy,0.5199999809265137,1.0063227505997812,93.52361298297713,,,,,,,,yfinance.info/recommendations
+PLT,Energy,0.5199999809265137,0.2958816919320123,-43.0996725413676,,,,,,,,yfinance.info/recommendations
 PLUS,Consumer Defensive,0.800000011920929,-2.0332535789671624,-354.15669358366546,6.4,6.4,6.4,6.4,1.0,,,yfinance.info/recommendations
 PM,Consumer Defensive,10.399999618530272,11.007761503640983,5.843864494262363,,,,,,,,yfinance.info/recommendations
 PMC,Consumer Cyclical,0.8999999761581421,1.7804962843050107,97.8329257191173,,,,,,,,yfinance.info/recommendations
@@ -542,7 +540,7 @@ PRI,Real Estate,2.5199999809265137,3.4208622955622263,35.748504819611064,,,,,,,,
 PRIME,Utilities,0.050000000745058,0.1149432307163807,129.88645800718652,,,,,,,,yfinance.info/recommendations
 PRIN,Real Estate,1.350000023841858,-0.9329219644613714,-169.1053294803983,,,,,,,,yfinance.info/recommendations
 PRINC,Healthcare,1.559999942779541,-1.3290099957766135,-185.19295157207765,,,,,,,,yfinance.info/recommendations
-PRM,Energy,8.520000457763672,5.768328191877343,-32.29662110380435,11.7,11.75,12.5,10.8,4.0,1.0,1970-01-01,yfinance.info/recommendations
+PRM,Energy,8.520000457763672,7.084431402479343,-16.849401152040983,11.7,11.75,12.5,10.8,4.0,,1970-01-01,yfinance.info/recommendations
 PROEN,Communication Services,0.5400000214576721,-0.5927621680056664,-209.77076749100277,,,,,,,,yfinance.info/recommendations
 PROS,Industrials,0.1299999952316284,-1.4735460015668105,-1233.496965858583,,,,,,,,yfinance.info/recommendations
 PROSPECT,Real Estate,8.579999923706055,,,10.2,10.2,10.2,10.2,1.0,,1970-01-01,yfinance.info/recommendations
@@ -552,12 +550,12 @@ PSGC,Industrials,4.360000133514404,-1.9247713608275592,-144.14613077720452,,,,,,
 PSH,Real Estate,3.5799999237060547,9.61273547426094,168.5121698078064,3.485,3.53,3.88,3.0,4.0,3.8,1970-01-01,yfinance.info/recommendations
 PSL,Industrials,8.65999984741211,-1.3352499678936849,-115.41859112494906,8.9,8.9,11.0,6.8,2.0,3.0,1970-01-01,yfinance.info/recommendations
 PSP,Basic Materials,6.900000095367432,7.486944933461586,8.50644681133006,9.7,9.7,9.7,9.7,1.0,1.0,1970-01-01,yfinance.info/recommendations
-PT,Technology,10.800000190734863,16.95652392127725,57.0048483501321,,,,,,,,yfinance.info/recommendations
-PTC,Energy,0.4399999976158142,0.2363882715198226,-46.275392545291574,,,,,,,,yfinance.info/recommendations
+PT,Technology,10.800000190734863,37.82212344317162,250.20484051119348,,,,,,,,yfinance.info/recommendations
+PTC,Energy,0.4399999976158142,,,,,,,,,,yfinance.info/recommendations
 PTG,Consumer Cyclical,6.960000038146973,4.3919962648493325,-36.89660573595837,8.56111,8.5,10.5,7.15,9.0,2.22222,1970-01-01,yfinance.info/recommendations
 PTL,Basic Materials,13.899999618530272,23.1418107468277,66.48785166855005,,,,,,,,yfinance.info/recommendations
-PTT,Energy,38.09999847412109,17.28657430433719,-54.62841208227643,43.25833,44.375,50.0,35.0,18.0,1.38889,1970-01-01,yfinance.info/recommendations
-PTTEP,Energy,144.0,87.61448992465218,-39.15660421899154,171.22726,177.5,193.0,125.0,22.0,1.86364,1970-01-01,yfinance.info/recommendations
+PTT,Energy,38.09999847412109,18.030463772351705,-52.67594620876781,43.25833,44.375,50.0,35.0,18.0,1.38889,1970-01-01,yfinance.info/recommendations
+PTTEP,Energy,144.0,76.55238035989758,-46.83862475007112,170.63635,177.5,193.0,112.0,22.0,1.86364,1970-01-01,yfinance.info/recommendations
 PTTGC,Basic Materials,39.09999847412109,78.13948712933909,99.84524342387601,47.88421,50.0,60.0,16.0,19.0,2.26316,1970-01-01,yfinance.info/recommendations
 PYLON,Industrials,3.539999961853028,4.62067778988666,30.52762258980214,,,,,,,,yfinance.info/recommendations
 Q-CON,Industrials,5.619999885559082,8.224605621422642,46.34529873490293,,,,,,,,yfinance.info/recommendations
@@ -571,16 +569,16 @@ QTC,Industrials,4.820000171661377,2.1220163856869907,-55.97476535035961,,,,,,,,y
 QTCG,Industrials,0.1400000005960464,-0.3391420053782938,-342.2442885245753,,,,,,,,yfinance.info/recommendations
 QUICK,Technology,4.71999979019165,2.682863853411595,-43.15966159603028,,,,,,,,yfinance.info/recommendations
 RABBIT,Industrials,0.270000010728836,0.1846592782141862,-31.607677453153304,,,,,,,,yfinance.info/recommendations
-RAM,Healthcare,20.350000381469727,12.739025899620312,-37.40036530308768,17.35,17.35,17.5,17.2,2.0,3.0,1970-01-01,yfinance.info/recommendations
+RAM,Healthcare,20.350000381469727,12.739025899620312,-37.40036530308768,17.35,17.35,17.5,17.2,2.0,,1970-01-01,yfinance.info/recommendations
 RATCH,Utilities,36.0,18.92964605505401,-47.41764984707219,44.08333,44.0,55.0,36.0,9.0,1.66667,1970-01-01,yfinance.info/recommendations
 RBF,Consumer Defensive,4.599999904632568,3.214721705566027,-30.114744082308686,5.575,6.35,6.8,2.8,4.0,2.0,1970-01-01,yfinance.info/recommendations
-RCL,Industrials,39.0,111.658379467245,186.30353709550002,60.0,60.0,60.0,60.0,1.0,,1970-01-01,yfinance.info/recommendations
-READY,Technology,2.6600000858306885,8.982754317753262,237.69751984605847,,,,,,,,yfinance.info/recommendations
+RCL,Industrials,39.0,111.658379467245,186.30353709550002,60.0,60.0,60.0,60.0,1.0,,,yfinance.info/recommendations
+READY,Technology,2.6600000858306885,16.07440246334794,504.30082498768354,,,,,,,,yfinance.info/recommendations
 RICHY,Real Estate,0.1400000005960464,-0.0757733844288242,-154.12384579015784,,,,,,,,yfinance.info/recommendations
 RJH,Healthcare,18.399999618530277,15.2132587488027,-17.319244216278534,22.4,22.4,22.4,22.4,1.0,2.0,1970-01-01,yfinance.info/recommendations
 RML,Real Estate,0.0700000002980232,-1.050109143488967,-1600.1559128830777,,,,,,,,yfinance.info/recommendations
 ROCK,Consumer Cyclical,10.5,25.476442278975053,142.6327836092862,,,,,,,,yfinance.info/recommendations
-ROCTEC,Technology,0.550000011920929,2.331128963379609,323.84162051886375,0.835,0.835,0.835,0.835,1.0,,,yfinance.info/recommendations
+ROCTEC,Technology,0.550000011920929,2.5858105450689863,370.1473616405552,0.835,0.835,0.835,0.835,1.0,,,yfinance.info/recommendations
 ROH,Consumer Cyclical,0.1500000059604644,-6.437132980829305,-4391.421816693757,,,,,,,,yfinance.info/recommendations
 ROJNA,Utilities,5.5,8.5380583224993,55.237424045441806,,,,,,,,yfinance.info/recommendations
 RP,Industrials,0.5099999904632568,3.833866042478003,651.7384537586997,,,,,,,,yfinance.info/recommendations
@@ -594,13 +592,13 @@ S,Consumer Cyclical,0.5199999809265137,-3.977513917954908,-864.9065507402414,,,,
 S11,Financial Services,4.5,5.033011101900373,11.844691153341616,,,,,,,,yfinance.info/recommendations
 SA,Real Estate,6.900000095367432,-7.898011538291488,-214.46393375550977,,,,,,,,yfinance.info/recommendations
 SAAM,Utilities,4.619999885559082,-0.2583212841680403,-105.59136992568952,,,,,,,,yfinance.info/recommendations
-SABINA,Consumer Cyclical,15.350000381469728,18.471247655156898,20.333857955176914,16.0,16.0,17.6,14.4,2.0,,1970-01-01,yfinance.info/recommendations
+SABINA,Consumer Cyclical,15.350000381469728,18.471247655156898,20.333857955176914,16.0,16.0,17.6,14.4,2.0,,,yfinance.info/recommendations
 SAF,Basic Materials,0.3199999928474426,0.0806830639604908,-74.78654194878193,,,,,,,,yfinance.info/recommendations
 SAFE,Healthcare,4.760000228881836,6.198019890633453,30.21049564296806,16.73333,16.5,19.0,14.7,3.0,,1970-01-01,yfinance.info/recommendations
 SAK,Financial Services,3.0799999237060547,-2.066396067859773,-167.09078308590838,3.79,3.53,4.8,3.04,3.0,,1970-01-01,yfinance.info/recommendations
 SALEE,Basic Materials,0.5199999809265137,0.9603203538511182,84.67699789912696,,,,,,,,yfinance.info/recommendations
-SAM,Basic Materials,0.1,-1.554385348184795,-1654.385348184795,,,,,,,,yfinance.info/recommendations
-SAMART,Technology,5.400000095367432,5.091448144602082,-5.713924913261596,7.2,7.2,7.2,7.2,1.0,1.0,1970-01-01,yfinance.info/recommendations
+SAM,Basic Materials,0.1000000014901161,-1.554385348184795,-1654.3853250226487,,,,,,,,yfinance.info/recommendations
+SAMART,Technology,5.400000095367432,3.287855748161351,-39.113783516745734,7.2,7.2,7.2,7.2,1.0,1.0,1970-01-01,yfinance.info/recommendations
 SAMCO,Real Estate,0.6399999856948853,-1.11894762032814,-274.83556958415136,,,,,,,,yfinance.info/recommendations
 SAMTEL,Communication Services,3.0,12.950576004619668,331.68586682065563,,,,,,,,yfinance.info/recommendations
 SANKO,Consumer Cyclical,0.9300000071525574,2.54241678154663,173.37814645087107,,,,,,,,yfinance.info/recommendations
@@ -613,22 +611,22 @@ SAWANG,Consumer Cyclical,5.5,-8.00620707922194,-245.56740144039892,,,,,,,,yfinan
 SC,Real Estate,1.7999999523162842,0.3299187231162208,-81.67118156355096,2.23286,2.16,2.5,1.95,7.0,1.44444,1970-01-01,yfinance.info/recommendations
 SCAP,Financial Services,1.5,,,2.56,2.56,2.56,2.56,1.0,1.0,1970-01-01,yfinance.info/recommendations
 SCB,Financial Services,156.0,,,159.5125,160.0,180.0,130.0,20.0,2.38095,1970-01-01,yfinance.info/recommendations
-SCC,Industrials,236.0,137.0838931483094,-41.91360459817399,263.65,279.0,332.0,171.0,20.0,2.75,1970-01-01,yfinance.info/recommendations
+SCC,Industrials,236.0,137.0838931483094,-41.91360459817399,263.65,279.0,332.0,171.0,20.0,2.7,1970-01-01,yfinance.info/recommendations
 SCCC,Basic Materials,153.5,263.8086100146298,71.86228665448195,193.5,193.5,202.0,185.0,2.0,1.0,1970-01-01,yfinance.info/recommendations
 SCG,Utilities,2.359999895095825,-1.3806114448609947,-158.50048755213763,,,,,,,,yfinance.info/recommendations
-SCGD,Basic Materials,6.300000190734863,4.962155547481496,-21.235628615073338,7.5,7.5,9.0,6.0,2.0,,1970-01-01,yfinance.info/recommendations
+SCGD,Basic Materials,6.300000190734863,5.010614097749869,-20.466445300767425,7.5,7.5,9.0,6.0,2.0,,1970-01-01,yfinance.info/recommendations
 SCGP,Consumer Cyclical,26.0,23.104643048093173,-11.135988276564717,35.86833,37.25,43.0,18.9,18.0,1.55556,1970-01-01,yfinance.info/recommendations
 SCI,Industrials,0.6899999976158142,0.7254778215473723,5.141713631035664,,,,,,,,yfinance.info/recommendations
 SCL,Consumer Cyclical,1.590000033378601,1.5069789802121776,-5.221449775067711,,,,,,,,yfinance.info/recommendations
 SCM,Consumer Defensive,0.1199999973177909,-0.153936630901204,-228.28052861829667,,,,,,,,yfinance.info/recommendations
 SCN,Utilities,0.4199999868869781,-1.362969662375153,-424.516596411687,,,,,,,,yfinance.info/recommendations
 SCP,Basic Materials,9.640000343322754,16.95169752969065,75.84747848512703,,,,,,,,yfinance.info/recommendations
-SDC,Technology,0.0199999995529651,0.0129384353648543,-35.307821729745434,,,,,,,,yfinance.info/recommendations
+SDC,Technology,0.0199999995529651,,,,,,,,,,yfinance.info/recommendations
 SE,Industrials,0.4099999964237213,0.7967069640032316,94.31877340307622,,,,,,,,yfinance.info/recommendations
-SE-ED,Consumer Cyclical,1.3,-0.545194105449712,-141.93800811151633,,,,,,,,yfinance.info/recommendations
+SE-ED,Consumer Cyclical,1.2999999523162842,-0.545194105449712,-141.93800964979332,,,,,,,,yfinance.info/recommendations
 SEAFCO,Industrials,2.539999961853028,6.08384086698382,139.52129757298988,2.6,2.6,2.6,2.6,1.0,3.0,1970-01-01,yfinance.info/recommendations
-SEAOIL,Energy,3.4200000762939453,1.6186468051067728,-52.671147105329716,,,,,,,,yfinance.info/recommendations
-SECURE,Technology,12.25,49.16876047612311,301.3776365397805,17.0,17.0,17.0,17.0,1.0,,1970-01-01,yfinance.info/recommendations
+SEAOIL,Energy,3.4200000762939453,1.5586255520304024,-54.42615446607258,,,,,,,,yfinance.info/recommendations
+SECURE,Technology,12.25,50.114313562202405,309.0964372424686,17.0,17.0,17.0,17.0,1.0,,1970-01-01,yfinance.info/recommendations
 SEI,Healthcare,1.559999942779541,0.3848187407450739,-75.33213109870887,,,,,,,,yfinance.info/recommendations
 SELIC,Basic Materials,3.0,4.8399807359900135,61.332691199667124,,,,,,,,yfinance.info/recommendations
 SENA,Real Estate,1.2699999809265137,-9.562517901759904,-852.954176801143,,,,,,,,yfinance.info/recommendations
@@ -637,18 +635,18 @@ SFLEX,Consumer Cyclical,2.9600000381469727,3.3307511773565803,12.525376163228238
 SFT,Industrials,1.4700000286102295,1.9419435791271888,32.105002811676485,,,,,,,,yfinance.info/recommendations
 SGC,Financial Services,1.590000033378601,0.3474879249261739,-78.14541398544536,,,,,,,,yfinance.info/recommendations
 SGF,Financial Services,0.1299999952316284,1.110272397619412,754.0557218030482,,,,,,,,yfinance.info/recommendations
-SGP,Energy,7.960000038146973,8.466170612165138,6.35892677879934,,,,,,,,yfinance.info/recommendations
+SGP,Energy,7.960000038146973,10.166489396198305,27.719715420566583,,,,,,,,yfinance.info/recommendations
 SHANG,Consumer Cyclical,42.0,49.90100002025252,18.81190481012504,,,,,,,,yfinance.info/recommendations
 SHR,Consumer Cyclical,1.4199999570846558,-1.9480515729915937,-237.1867346384333,2.02,2.1,2.5,1.6,5.0,1.33333,1970-01-01,yfinance.info/recommendations
 SIAM,Consumer Cyclical,0.8100000023841858,,,,,,,,,,yfinance.info/recommendations
-SICT,Technology,2.7799999713897705,3.191480723330733,14.801466049485462,,,,,,,,yfinance.info/recommendations
-SIMAT,Technology,1.4199999570846558,2.836659258237872,99.7647425329295,,,,,,,,yfinance.info/recommendations
+SICT,Technology,2.7799999713897705,0.5667729280110554,-79.61248439410178,,,,,,,,yfinance.info/recommendations
+SIMAT,Technology,1.4199999570846558,1.418329629118936,-0.11762873353524854,,,,,,,,yfinance.info/recommendations
 SINGER,Financial Services,10.550000190734863,6.9332857559610375,-34.28165279039585,16.5,16.5,17.0,16.0,2.0,1.0,1970-01-01,yfinance.info/recommendations
 SINO,Industrials,0.949999988079071,0.8832038031083469,-7.0311774535690335,,,,,,,,yfinance.info/recommendations
 SIRI,Real Estate,1.3899999856948853,-2.229882565195063,-260.42320778012856,1.66667,1.675,1.9,1.46,12.0,1.33333,1970-01-01,yfinance.info/recommendations
 SIRIPRT,Real Estate,4.900000095367432,,,,,,,,,,yfinance.info/recommendations
-SIS,Technology,22.899999618530277,10.556145784205908,-53.90329275086948,25.5,25.5,27.0,24.0,2.0,1.25,1970-01-01,yfinance.info/recommendations
-SISB,Consumer Defensive,8.15999984741211,7.78149955350412,-4.638484080707774,11.58333,11.3,14.8,8.5,6.0,1.85714,1970-01-01,yfinance.info/recommendations
+SIS,Technology,22.899999618530277,14.967201596680942,-34.64103997377473,25.5,25.5,27.0,24.0,2.0,1.25,1970-01-01,yfinance.info/recommendations
+SISB,Consumer Defensive,8.15999984741211,7.78149955350412,-4.638484080707774,11.58333,11.3,14.8,8.5,6.0,,1970-01-01,yfinance.info/recommendations
 SITHAI,Consumer Cyclical,1.0399999618530271,2.391583399708576,129.95995071455152,,,,,,,,yfinance.info/recommendations
 SJWD,Industrials,11.600000381469728,9.524457171634392,-17.89261328948649,14.02857,14.0,15.9,12.8,7.0,1.0,1970-01-01,yfinance.info/recommendations
 SK,Basic Materials,0.5299999713897705,1.2861603860104855,142.67178404517733,,,,,,,,yfinance.info/recommendations
@@ -656,18 +654,18 @@ SKE,Utilities,0.1899999976158142,-0.6077000211865665,-419.842120427472,,,,,,,,yf
 SKIN,Consumer Defensive,0.6000000238418579,,,,,,,,,,yfinance.info/recommendations
 SKN,Basic Materials,4.820000171661377,-1.8510562184487345,-138.40365461669072,,,,,,,,yfinance.info/recommendations
 SKR,Healthcare,8.0600004196167,6.027923079767493,-25.211876353051643,,,,,,,,yfinance.info/recommendations
-SKY,Technology,14.199999809265137,8.904272746276915,-37.293853057187334,21.575,21.575,25.75,17.4,2.0,1.0,1970-01-01,yfinance.info/recommendations
+SKY,Technology,14.199999809265137,84.6270012040965,495.96480521696594,21.575,21.575,25.75,17.4,2.0,1.0,1970-01-01,yfinance.info/recommendations
 SLP,Industrials,0.4300000071525574,0.4915733318835988,14.319377606241797,,,,,,,,yfinance.info/recommendations
-SMART,Unknown,0.550000011920929,0.8208154066850868,49.239161617162246,,,,,,,,yfinance.info/recommendations
+SMART,Unknown,0.550000011920929,0.8778774403049058,59.61407659589547,,,,,,,,yfinance.info/recommendations
 SMD100,Healthcare,1.5399999618530271,1.9272718817864152,25.14752789132524,,,,,,,,yfinance.info/recommendations
 SMIT,Basic Materials,3.5199999809265137,3.5822610814764344,1.7687812752070737,,,,,,,,yfinance.info/recommendations
 SMO,Consumer Defensive,2.6600000858306885,-0.2562319473914641,-109.63277966630012,,,,,,,,yfinance.info/recommendations
 SMPC,Consumer Cyclical,9.600000381469728,12.993592016838264,35.34991146374296,,,,,,,,yfinance.info/recommendations
-SMT,Technology,5.739999771118164,3.195071389654001,-44.33673315231519,10.8,10.8,10.8,10.8,1.0,,1970-01-01,yfinance.info/recommendations
-SNC,Technology,7.820000171661377,6.942968368135428,-11.215240208103744,,,,,,,,yfinance.info/recommendations
+SMT,Technology,5.739999771118164,2.087051488013466,-63.64021652901732,10.8,10.8,10.8,10.8,1.0,,1970-01-01,yfinance.info/recommendations
+SNC,Technology,7.820000171661377,4.286220268083607,-45.18900033255383,,,,,,,,yfinance.info/recommendations
 SNNP,Consumer Defensive,6.340000152587891,2.087946332804095,-67.06709333513459,6.9,6.9,7.4,6.4,4.0,2.8,1970-01-01,yfinance.info/recommendations
 SNP,Consumer Cyclical,8.0600004196167,17.072865196213513,111.82213780859121,,,,,,,,yfinance.info/recommendations
-SNPS,Consumer Defensive,4.380000114440918,3.559696352675011,-18.728395898012753,5.0,5.0,5.0,5.0,1.0,1.0,1970-01-01,yfinance.info/recommendations
+SNPS,Consumer Defensive,4.380000114440918,3.559696352675011,-18.728395898012753,5.0,5.0,5.0,5.0,1.0,,1970-01-01,yfinance.info/recommendations
 SO,Industrials,4.539999961853027,9.042752199546843,99.1795655402603,,,,,,,,yfinance.info/recommendations
 SOLAR,Technology,0.3100000023841858,,,,,,,,,,yfinance.info/recommendations
 SONIC,Industrials,1.4600000381469729,2.5483866864106712,74.54702875522354,,,,,,,,yfinance.info/recommendations
@@ -678,9 +676,9 @@ SPALI,Real Estate,14.649999618530272,4.597804636931055,-68.6156671900834,17.3535
 SPC,Consumer Defensive,56.25,89.07639655974111,58.35803832842864,,,,,,,,yfinance.info/recommendations
 SPCG,Utilities,9.880000114440918,7.507167848619899,-24.016520630934135,,,,,,,,yfinance.info/recommendations
 SPG,Basic Materials,12.199999809265137,12.004353674952004,-1.6036568637038178,,,,,,,,yfinance.info/recommendations
-SPI,Real Estate,34.4,-8.197391324657062,-123.82962594377054,,,,,,,,yfinance.info/recommendations
-SPRC,Energy,13.199999809265137,21.32483141641596,61.55175548902637,15.70714,15.25,19.7,13.5,14.0,1.78571,1970-01-01,yfinance.info/recommendations
-SPREME,Technology,1.3799999952316284,0.5667729280110554,-58.92949782830076,,,,,,,,yfinance.info/recommendations
+SPI,Real Estate,34.400001525878906,-8.197391324657062,-123.82962488676117,,,,,,,,yfinance.info/recommendations
+SPRC,Energy,13.199999809265137,20.93517502840836,58.599813112981025,15.70714,15.25,19.7,13.5,14.0,1.85714,1970-01-01,yfinance.info/recommendations
+SPREME,Technology,1.3799999952316284,1.0269047138822576,-25.58661467894462,,,,,,,,yfinance.info/recommendations
 SPRIME,Real Estate,4.019999980926514,,,,,,,,,,yfinance.info/recommendations
 SPTX,Technology,0.0099999997764825,,,,,,,,,,yfinance.info/recommendations
 SPVI,Technology,3.1600000858306885,1.84201201603593,-41.708482088483585,,,,,,,,yfinance.info/recommendations
@@ -688,7 +686,7 @@ SQ,Industrials,0.1500000059604644,-3.408452651194156,-2372.3016771696157,,,,,,,,
 SR,Industrials,0.3799999952316284,-0.1289333235674414,-133.92982241719508,,,,,,,,yfinance.info/recommendations
 SRICHA,Industrials,17.149999618530273,57.85955755891087,237.37352096728114,,,,,,,,yfinance.info/recommendations
 SRIPANWA,Real Estate,4.940000057220459,,,,,,,,,,yfinance.info/recommendations
-SRS,Technology,2.0799999237060547,9.455530860792903,354.5928465201789,,,,,,,,yfinance.info/recommendations
+SRS,Technology,2.0799999237060547,0.2833864640055277,-86.37565026922684,,,,,,,,yfinance.info/recommendations
 SSF,Consumer Defensive,5.0,11.1159522342576,122.319044685152,,,,,,,,yfinance.info/recommendations
 SSP,Utilities,6.360000133514404,-4.749168653162384,-174.67246153245114,14.1,14.1,14.1,14.1,1.0,,1970-01-01,yfinance.info/recommendations
 SSSC,Basic Materials,2.299999952316284,,,,,,,,,,yfinance.info/recommendations
@@ -710,41 +708,41 @@ STX,Basic Materials,0.6499999761581421,-0.0625695490733547,-109.62608482590647,,
 SUC,Industrials,27.0,52.53495624513627,94.57391201902323,,,,,,,,yfinance.info/recommendations
 SUN,Consumer Defensive,1.9700000286102293,0.4112009138252843,-79.12685746936901,2.3,2.3,2.3,2.3,1.0,,1970-01-01,yfinance.info/recommendations
 SUPER,Utilities,0.1099999994039535,0.5820780573994624,429.16187323046654,,,,,,,,yfinance.info/recommendations
-SUSCO,Energy,2.319999933242798,0.885582700017274,-61.828330797430496,3.1,3.1,3.1,3.1,1.0,,1970-01-01,yfinance.info/recommendations
-SUTHA,Basic Materials,3.28,5.492418021041394,67.45176893418886,,,,,,,,yfinance.info/recommendations
-SVOA,Technology,1.6799999475479126,1.2590114190202863,-25.058841766161414,,,,,,,,yfinance.info/recommendations
+SUSCO,Energy,2.319999933242798,0.885582700017274,-61.828330797430496,3.1,3.1,3.1,3.1,1.0,,,yfinance.info/recommendations
+SUTHA,Basic Materials,3.2799999713897705,5.492418021041394,67.45177039480885,,,,,,,,yfinance.info/recommendations
+SVOA,Technology,1.6799999475479126,7.927199599258718,371.8571337355735,,,,,,,,yfinance.info/recommendations
 SVR,Real Estate,0.3000000119209289,,,,,,,,,,yfinance.info/recommendations
 SVT,Industrials,1.4800000190734863,4.601087297591117,210.88427285774648,,,,,,,,yfinance.info/recommendations
-SWC,Basic Materials,4.88,5.603115920876645,14.817949198291908,,,,,,,,yfinance.info/recommendations
+SWC,Basic Materials,4.880000114440918,5.603115920876645,14.817946505695348,,,,,,,,yfinance.info/recommendations
 SYMC,Communication Services,5.860000133514404,5.986680319007025,2.16177786017638,8.9,8.9,8.9,8.9,1.0,1.0,1970-01-01,yfinance.info/recommendations
-SYNEX,Technology,8.899999618530273,6.708115350462996,-24.627914179947354,11.216,11.2,12.6,10.2,5.0,1.33333,1970-01-01,yfinance.info/recommendations
+SYNEX,Technology,8.899999618530273,7.742078851358723,-13.010346256203173,11.216,11.2,12.6,10.2,5.0,1.33333,1970-01-01,yfinance.info/recommendations
 SYNTEC,Industrials,1.75,4.527589927116322,158.719424406647,,,,,,,,yfinance.info/recommendations
 TACC,Consumer Defensive,6.139999866485596,7.249039500887805,18.062535155021095,7.6125,7.75,8.1,6.85,4.0,1.0,1970-01-01,yfinance.info/recommendations
 TAE,Basic Materials,1.4299999475479126,4.717631259694115,229.90429599551084,,,,,,,,yfinance.info/recommendations
 TAKUNI,Energy,0.3499999940395355,,,,,,,,,,yfinance.info/recommendations
-TAN,Consumer Cyclical,3.94,8.815609733139421,123.7464399273965,,,,,,,,yfinance.info/recommendations
-TAPAC,Unknown,0.54,0.8048591560234784,49.04799185619969,,,,,,,,yfinance.info/recommendations
+TAN,Consumer Cyclical,3.940000057220459,8.815609733139421,123.74643667793612,,,,,,,,yfinance.info/recommendations
+TAPAC,Unknown,0.5400000214576721,1.6097183120469567,198.09597186712972,,,,,,,,yfinance.info/recommendations
 TASCO,Basic Materials,16.25,12.569191304883072,-22.651130431488788,20.7,21.0,21.3,18.9,5.0,1.6,1970-01-01,yfinance.info/recommendations
 TATG,Consumer Cyclical,0.9900000095367432,4.14588273272034,318.7760295740147,,,,,,,,yfinance.info/recommendations
 TBN,Technology,3.5,,,,,,,,,,yfinance.info/recommendations
 TBSP,Industrials,1.0,-0.3599409524387725,-135.99409524387724,,,,,,,,yfinance.info/recommendations
 TC,Consumer Defensive,8.300000190734863,3.8680118522570894,-53.39744863409908,,,,,,,,yfinance.info/recommendations
 TCAP,Financial Services,79.5,,,92.33333,91.0,100.0,85.0,6.0,1.83333,1970-01-01,yfinance.info/recommendations
-TCC,Energy,0.2599999904632568,0.2458438023806155,-5.44468792380276,,,,,,,,yfinance.info/recommendations
+TCC,Energy,0.2599999904632568,,,,,,,,,,yfinance.info/recommendations
 TCJ,Industrials,2.700000047683716,6.34949508251539,135.16648038441755,,,,,,,,yfinance.info/recommendations
 TCMC,Consumer Cyclical,0.1400000005960464,-4.346001831922734,-3204.2870095855305,,,,,,,,yfinance.info/recommendations
-TCOAT,Consumer Cyclical,23.95,30.21871302687275,26.174167126817327,,,,,,,,yfinance.info/recommendations
-TEAM,Technology,4.71999979019165,1.1749222307674525,-75.1075787501307,,,,,,,1970-01-01,yfinance.info/recommendations
+TCOAT,Consumer Cyclical,23.950000762939453,30.21871302687275,26.174163107475067,,,,,,,,yfinance.info/recommendations
+TEAM,Technology,4.71999979019165,1.356723130216458,-71.25586460754123,,,,,,,1970-01-01,yfinance.info/recommendations
 TEAMG,Industrials,2.680000066757202,3.50207807583453,30.67455181342743,,,,,,,,yfinance.info/recommendations
-TEGH,Basic Materials,3.039999961853028,-7.682281404131736,-352.7066283069626,4.74,4.74,4.74,4.74,1.0,1.0,1970-01-01,yfinance.info/recommendations
+TEGH,Basic Materials,3.039999961853028,-7.682281404131736,-352.7066283069626,4.74,4.74,4.74,4.74,1.0,,1970-01-01,yfinance.info/recommendations
 TEKA,Industrials,1.690000057220459,0.2699281797477774,-84.02791889890656,,,,,,,,yfinance.info/recommendations
-TERA,Technology,1.25,0.4959263120096734,-60.32589503922613,,,,,,,,yfinance.info/recommendations
+TERA,Technology,1.25,2.581996350388609,106.55970803108872,,,,,,,,yfinance.info/recommendations
 TFG,Consumer Defensive,9.600000381469728,13.143668883591776,36.91321209697206,11.955,12.45,14.2,5.9,10.0,1.1,1970-01-01,yfinance.info/recommendations
 TFI,Consumer Cyclical,0.0399999991059303,-0.1167962465516399,-391.990622905599,,,,,,,,yfinance.info/recommendations
 TFM,Consumer Defensive,5.960000038146973,7.398459223298657,24.1352210728998,5.0,5.0,5.0,5.0,1.0,,1970-01-01,yfinance.info/recommendations
 TFMAMA,Consumer Defensive,179.5,152.47440468162097,-15.056041960099739,,,,,,,,yfinance.info/recommendations
 TGE,Utilities,0.8100000023841858,1.3083538659163587,61.52516815620971,,,,,,,,yfinance.info/recommendations
-TGH,Financial Services,10.2,38.270702741267066,275.2029680516379,,,,,,,,yfinance.info/recommendations
+TGH,Financial Services,10.199999809265137,38.270702741267066,275.2029750677446,,,,,,,,yfinance.info/recommendations
 TGPRO,Basic Materials,0.0299999993294477,-0.1104812656314135,-468.27089366954146,,,,,,,,yfinance.info/recommendations
 TH,Financial Services,0.3700000047683716,0.5787809398158119,56.4272790153454,,,,,,,,yfinance.info/recommendations
 THAI,Industrials,5.079999923706055,10.929028565966176,115.13836082881338,7.00235,7.0,8.8,5.3,17.0,1.5625,1970-01-01,yfinance.info/recommendations
@@ -754,7 +752,7 @@ THE,Basic Materials,0.7300000190734863,4.267603996428816,484.6032719074782,,,,,,
 THG,Healthcare,7.960000038146973,8.017434327431307,0.7215362940840424,7.3,7.3,7.4,7.2,2.0,,1970-01-01,yfinance.info/recommendations
 THIP,Consumer Cyclical,22.299999237060547,36.47799515225015,63.578459193967504,,,,,,,,yfinance.info/recommendations
 THMUI,Industrials,0.2800000011920929,0.5605388390728285,100.19244167369594,,,,,,,,yfinance.info/recommendations
-THRE,Financial Services,0.35,,,,,,,,,,yfinance.info/recommendations
+THRE,Financial Services,0.4699999988079071,,,,,,,,,,yfinance.info/recommendations
 THREL,Financial Services,1.1699999570846558,,,,,,,,,,yfinance.info/recommendations
 TIDLOR,Financial Services,16.799999237060547,-5.8582292388036485,-134.8704137193083,23.3125,24.0,28.0,18.0,16.0,1.4375,1970-01-01,yfinance.info/recommendations
 TIF1,Financial Services,7.960000038146973,,,,,,,,,,yfinance.info/recommendations
@@ -762,14 +760,14 @@ TIGER,Industrials,0.4099999964237213,-0.8693144269152718,-312.027910853166,,,,,,
 TIPAK,Consumer Cyclical,1.3899999856948853,,,,,,,,,,yfinance.info/recommendations
 TIPCO,Consumer Defensive,6.519999980926514,3.515530064205007,-46.080827078385376,,,,,,,,yfinance.info/recommendations
 TIPH,Financial Services,23.950000762939453,,,,,,,,,,yfinance.info/recommendations
-TISCO,Financial Services,128.5,,,121.75,120.0,146.0,95.0,16.0,3.0625,1970-01-01,yfinance.info/recommendations
+TISCO,Financial Services,128.5,,,123.625,121.0,146.0,95.0,16.0,3.0625,1970-01-01,yfinance.info/recommendations
 TITLE,Real Estate,7.800000190734863,5.782196604636399,-25.869276112265847,12.5,12.5,12.5,12.5,1.0,,,yfinance.info/recommendations
 TK,Financial Services,4.019999980926514,-3.637958240752382,-190.49647407993072,,,,,,,,yfinance.info/recommendations
 TKC,Industrials,7.980000019073486,5.044162601664041,-36.7899424861193,,,,,,,,yfinance.info/recommendations
 TKN,Consumer Defensive,5.71999979019165,4.578307616465668,-19.959654118933617,7.33333,4.5,13.5,4.0,3.0,,1970-01-01,yfinance.info/recommendations
 TKS,Industrials,7.880000114440918,7.555126027992886,-4.1227675346433905,,,,,,,,yfinance.info/recommendations
 TKT,Consumer Cyclical,0.7099999785423279,1.407430228586959,98.22961565104508,,,,,,,,yfinance.info/recommendations
-TL,Technology,0.4000000059604645,1.2812244316374386,220.30610313642677,,,,,,,,yfinance.info/recommendations
+TL,Technology,0.4000000059604645,0.1062699240020728,-73.43251939536812,,,,,,,,yfinance.info/recommendations
 TLHPF,Unknown,4.4,0.4250796960082915,-90.33909781799338,,,,,,,,yfinance.info/recommendations
 TLI,Financial Services,10.899999618530272,,,15.82,15.0,19.0,13.3,5.0,1.16667,1970-01-01,yfinance.info/recommendations
 TM,Healthcare,1.0399999618530271,6.376495797078953,513.1246183622534,,,,,,,,yfinance.info/recommendations
@@ -789,9 +787,9 @@ TNPC,Consumer Cyclical,0.8700000047683716,-0.0905403935197661,-110.4069417268419
 TNR,Consumer Defensive,5.78000020980835,6.71755923845556,16.220743851466008,,,,,,,,yfinance.info/recommendations
 TOA,Basic Materials,15.550000190734863,22.91920528385857,47.39038586967022,17.86667,18.5,19.0,16.1,3.0,1.66667,1970-01-01,yfinance.info/recommendations
 TOG,Healthcare,7.119999885559082,9.737781744010649,36.766599726511245,,,,,,,,yfinance.info/recommendations
-TOP,Energy,57.75,75.98299566148211,31.572286859709276,75.25,75.0,100.0,55.0,20.0,1.85,1970-01-01,yfinance.info/recommendations
+TOP,Energy,57.75,76.4789219734918,32.43103372033211,75.25,75.0,100.0,55.0,20.0,1.85,1970-01-01,yfinance.info/recommendations
 TOPP,Consumer Cyclical,115.0,338.1699591955664,194.06083408310118,,,,,,,,yfinance.info/recommendations
-TPA,Basic Materials,2.68,2.0731670757869174,-22.643019560189654,,,,,,,,yfinance.info/recommendations
+TPA,Basic Materials,2.680000066757202,2.0731670757869174,-22.643021487105862,,,,,,,,yfinance.info/recommendations
 TPAC,Consumer Cyclical,9.5,18.21708680540259,91.758808477922,,,,,,,,yfinance.info/recommendations
 TPBI,Consumer Cyclical,3.819999933242798,8.412694200510764,120.22760072064263,,,,,,,,yfinance.info/recommendations
 TPCH,Utilities,0.7900000214576721,-0.7909427195476646,-200.11932886890978,,,,,,,,yfinance.info/recommendations
@@ -803,31 +801,31 @@ TPLAS,Consumer Cyclical,1.0,1.2273751742362056,22.737517423620556,,,,,,,,yfinanc
 TPOLY,Industrials,0.0700000002980232,,,,,,,,,,yfinance.info/recommendations
 TPP,Consumer Cyclical,12.300000190734863,22.458902715394444,82.5927021717602,,,,,,,,yfinance.info/recommendations
 TPRIME,Real Estate,8.319999694824219,,,,,,,,,,yfinance.info/recommendations
-TPS,Technology,3.059999942779541,8.972908174818038,193.23229877800344,,,,,,,,yfinance.info/recommendations
+TPS,Technology,3.059999942779541,13.23774320511007,332.6059951846146,,,,,,,,yfinance.info/recommendations
 TQM,Financial Services,14.0,18.283817981872453,30.59869987051752,18.76667,19.3,20.0,17.0,3.0,1.33333,1970-01-01,yfinance.info/recommendations
 TQR,Financial Services,6.179999828338623,,,,,,,,,,yfinance.info/recommendations
 TRC,Industrials,0.2899999916553497,-1.4283292526482554,-592.5273426717034,,,,,,,,yfinance.info/recommendations
 TRITN,Industrials,0.0199999995529651,0.0356268265145359,78.13413655428828,,,,,,,,yfinance.info/recommendations
 TRP,Healthcare,3.5999999046325684,2.427207182485985,-32.577576478193926,,,,,,0.0,1970-01-01,yfinance.info/recommendations
 TRT,Industrials,9.720000267028809,16.803345084690466,72.87391587517807,,,,,,,,yfinance.info/recommendations
-TRU,Consumer Cyclical,3.7200000286102295,4.5630233053523135,22.661915867162847,,,,,,,,yfinance.info/recommendations
+TRU,Consumer Cyclical,3.7200000286102295,4.563125152571813,22.664653695622967,,,,,,,,yfinance.info/recommendations
 TRUBB,Basic Materials,0.8299999833106995,-0.7053985786645424,-184.9877822708926,,,,,,,,yfinance.info/recommendations
 TRUE,Communication Services,12.800000190734863,13.412904602395136,4.788315644744415,17.2775,17.05,22.3,14.0,20.0,1.38095,1970-01-01,yfinance.info/recommendations
 TRV,Consumer Cyclical,1.5499999523162842,1.222723670237467,-21.114599493357595,,,,,,,,yfinance.info/recommendations
 TSC,Consumer Cyclical,15.449999809265137,17.380698574553755,12.496432292062595,,,,,,,,yfinance.info/recommendations
 TSE,Utilities,0.8600000143051147,-1.0697664307299497,-224.39144336460592,,,,,,,,yfinance.info/recommendations
 TSI,Financial Services,0.0299999993294477,,,,,,,,,,yfinance.info/recommendations
-TSR,Unknown,0.04,,,,,,,,,,yfinance.info/recommendations
-TSTE,Consumer Defensive,10.55,4.7915900135191976,-54.58208517991282,,,,,,,,yfinance.info/recommendations
+TSR,Unknown,0.0399999991059303,,,,,,,,,,yfinance.info/recommendations
+TSTE,Consumer Defensive,10.550000190734863,4.7915900135191976,-54.582086001029374,,,,,,,,yfinance.info/recommendations
 TSTH,Basic Materials,0.800000011920929,2.5596019390569045,219.95023761448297,,,,,,,,yfinance.info/recommendations
-TTA,Industrials,4.71999979019165,17.04919965755474,261.2118732077841,6.8,6.8,6.8,6.8,1.0,1.0,1970-01-01,yfinance.info/recommendations
+TTA,Industrials,4.71999979019165,17.04919965755474,261.2118732077841,6.8,6.8,6.8,6.8,1.0,,1970-01-01,yfinance.info/recommendations
 TTB,Financial Services,2.680000066757202,,,2.91316,3.0,3.5,1.9,19.0,2.55,1970-01-01,yfinance.info/recommendations
-TTCL,Industrials,0.08,-38.09482101405753,-47718.52626757191,,,,,,,,yfinance.info/recommendations
-TTI,Consumer Cyclical,25.3,2.548727457028706,-89.92597843071657,,,,,,,,yfinance.info/recommendations
+TTCL,Industrials,0.0799999982118606,-38.09482101405753,-47718.52733192897,,,,,,,,yfinance.info/recommendations
+TTI,Consumer Cyclical,25.299999237060547,2.548727457028706,-89.9259781269273,,,,,,,,yfinance.info/recommendations
 TTT,Consumer Cyclical,48.400001525878906,149.76047808684092,209.42246563105124,,,,,,,,yfinance.info/recommendations
-TTW,Utilities,9.779999732971191,8.7808889618196,-10.215856834671486,10.28,10.0,11.0,9.9,5.0,2.2,1970-01-01,yfinance.info/recommendations
+TTW,Utilities,9.779999732971191,8.7808889618196,-10.215856834671486,10.28,10.0,11.0,9.9,5.0,,1970-01-01,yfinance.info/recommendations
 TU,Consumer Defensive,13.350000381469728,2.067349299715353,-84.5142378978138,15.02941,15.5,20.5,10.7,17.0,1.44444,1970-01-01,yfinance.info/recommendations
-TU-PF,Unknown,0.83,5.878197090623757,608.2165169426213,,,,,,,,yfinance.info/recommendations
+TU-PF,Unknown,1.0499999523162842,1.3168161604573578,25.411068596001467,,,,,,,,yfinance.info/recommendations
 TURBO,Financial Services,1.5,-0.956419932795376,-163.76132885302505,2.12,2.12,2.3,1.94,2.0,,1970-01-01,yfinance.info/recommendations
 TURTLE,Consumer Cyclical,2.9200000762939453,,,,,,,,,,yfinance.info/recommendations
 TVDH,Consumer Cyclical,0.0299999993294477,0.2595359988920632,765.1200156438179,,,,,,,,yfinance.info/recommendations
@@ -856,7 +854,7 @@ UTP,Basic Materials,8.420000076293945,17.03363157860611,102.2996606207092,,,,,,,
 UV,Utilities,0.8100000023841858,2.657536982265972,228.09098449921893,,,,,,,,yfinance.info/recommendations
 UVAN,Consumer Defensive,12.149999618530272,7.060942364445455,-41.88524620464487,,,,,,,,yfinance.info/recommendations
 VARO,Basic Materials,4.840000152587891,-4.592028280456795,-194.87661437368945,,,,,,,,yfinance.info/recommendations
-VCOM,Technology,3.819999933242798,3.692307103452248,-3.342744293771526,,,,,,,,yfinance.info/recommendations
+VCOM,Technology,3.819999933242798,2.219112689490098,-41.908043762548104,,,,,,,,yfinance.info/recommendations
 VGI,Industrials,0.8799999952316284,-0.2350026398099276,-126.70484557764932,1.03333,1.11,1.19,0.8,3.0,3.66667,1970-01-01,yfinance.info/recommendations
 VIBE,Consumer Cyclical,0.4000000059604645,-0.078236729530764,-119.55918209123648,,,,,,,,yfinance.info/recommendations
 VIBHA,Healthcare,1.2999999523162842,0.8051946130083276,-38.061950573639145,,,,,,,,yfinance.info/recommendations
@@ -874,9 +872,9 @@ WFX,Consumer Cyclical,1.059999942779541,1.3876283253293185,30.908339644874644,,,
 WGE,Industrials,0.6299999952316284,3.6553225614558142,480.20993478133016,,,,,,,,yfinance.info/recommendations
 WHA,Real Estate,4.440000057220459,-0.3077214079046487,-106.93066225087595,5.45867,5.6,6.2,4.4,15.0,1.53333,1970-01-01,yfinance.info/recommendations
 WHABT,Real Estate,6.0,,,,,,,,,,yfinance.info/recommendations
-WHAIR,Real Estate,7.860000133514404,,,8.7,8.7,8.7,8.7,1.0,,1970-01-01,yfinance.info/recommendations
+WHAIR,Real Estate,7.860000133514404,,,8.7,8.7,8.7,8.7,1.0,,,yfinance.info/recommendations
 WHART,Real Estate,10.800000190734863,,,11.7,11.7,11.7,11.7,1.0,,1970-01-01,yfinance.info/recommendations
-WHAUP,Utilities,6.539999961853027,1.438454640462051,-78.0052805985876,8.80556,9.0,10.1,7.5,9.0,1.0,1970-01-01,yfinance.info/recommendations
+WHAUP,Utilities,6.539999961853027,1.438454640462051,-78.0052805985876,8.80556,9.0,10.1,7.5,9.0,,1970-01-01,yfinance.info/recommendations
 WICE,Industrials,2.539999961853028,2.854733209175825,12.39107291533923,4.0,4.0,4.0,4.0,1.0,,,yfinance.info/recommendations
 WIIK,Industrials,1.0700000524520874,2.9155330512530813,172.47971105904534,,,,,,,,yfinance.info/recommendations
 WIN,Real Estate,0.2899999916553497,0.0508828374038579,-82.45419349379513,,,,,,,,yfinance.info/recommendations
@@ -886,7 +884,7 @@ WINNER,Consumer Defensive,2.240000009536743,2.5304964176639797,12.96858959332390
 WORK,Communication Services,2.940000057220459,4.929893597561619,67.68345243579516,8.45,8.45,9.45,7.45,2.0,,,yfinance.info/recommendations
 WP,Utilities,3.640000104904175,8.927196913618674,145.2526553939121,,,,,,,,yfinance.info/recommendations
 WPH,Healthcare,5.860000133514404,0.328174547704183,-94.39975187325862,,,,,,,,yfinance.info/recommendations
-WSOL,Industrials,0.03,-13.469798549039613,-44999.32849679871,,,,,,,,yfinance.info/recommendations
+WSOL,Industrials,0.0299999993294477,-13.469798549039613,-44999.329500376996,,,,,,,,yfinance.info/recommendations
 XBIO,Consumer Cyclical,0.0399999991059303,-0.4581400314696476,-1245.3501042746896,,,,,,,,yfinance.info/recommendations
 XO,Consumer Defensive,22.700000762939453,16.609883002783533,-26.82871169810173,23.9,23.9,24.0,23.8,2.0,,1970-01-01,yfinance.info/recommendations
 XPG,Financial Services,0.4900000095367431,0.144460204959389,-70.51832609228623,,,,,,,,yfinance.info/recommendations
