@@ -1,13 +1,13 @@
 sector,model,MAD,n,_fallback_by_n
-Basic Materials,fcf_dcf,21.855890048742545,70,False
-Communication Services,fcf_dcf,12.36862728834042,82,False
-Consumer Cyclical,fcf_dcf,27.048240441772442,190,False
-Consumer Defensive,fcf_dcf,25.736434185091042,102,False
-Energy,fcf_dcf,21.24488419048691,71,False
-Financial Services,eps_dcf,27.282704894771744,287,False
-Healthcare,fcf_dcf,34.902214999683395,336,False
-Industrials,fcf_dcf,38.72580245106772,260,False
-Real Estate,eps_dcf,24.98097821525986,105,False
-Technology,fcf_dcf,32.99430709366867,267,False
-Unknown,fcf_dcf,40.89429798307104,1,False
-Utilities,eps_dcf,62.836008553681964,49,False
+Basic Materials,eps_dcf,65.36382354059978,70,False
+Communication Services,fcf_dcf,10.086816773018302,82,False
+Consumer Cyclical,fcf_dcf,10.53632076258413,190,False
+Consumer Defensive,eps_dcf,35.9316134483652,102,False
+Energy,eps_dcf,23.964480022991957,71,False
+Financial Services,eps_dcf,28.067559925585805,287,False
+Healthcare,fcf_dcf,5.919677365134613,336,False
+Industrials,eps_dcf,70.56365687618012,260,False
+Real Estate,eps_dcf,22.28896208031129,105,False
+Technology,fcf_dcf,24.929191252638503,267,False
+Utilities,eps_dcf,65.22910037537068,49,False
+Unknown,eps_dcf,,1,True
